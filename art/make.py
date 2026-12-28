@@ -1,4 +1,6 @@
-"""Draws the item's texture, the mod's icon and the Workshop preview from the shapes below (needs rsvg-convert)."""
+"""Draws the item's texture, the mod's icon and the Workshop preview (needs rsvg-convert)."""
+import base64
+import os
 import subprocess
 from pathlib import Path
 
@@ -39,27 +41,26 @@ def svg(w, h, body):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{DEFS}{body}</svg>'
 
 
-def text(x, y, size, s, fill='#e8eceb', weight=400, anchor='start'):
-    return f'<text x="{x}" y="{y}" font-family="Helvetica Neue, Arial, sans-serif" font-size="{size}" font-weight="{weight}" fill="{fill}" text-anchor="{anchor}">{s}</text>'
+def title(x, y, size, s, fill):
+    """thick letters with an ink outline, as in the picture"""
+    return (f'<text x="{x}" y="{y}" font-family="Impact" font-size="{size}" fill="{fill}" '
+            f'stroke="#0f0d0c" stroke-width="14" stroke-linejoin="round" paint-order="stroke" letter-spacing="2">{s}</text>')
 
 
 def preview():
-    b = '<rect width="1280" height="720" fill="#20282b"/><circle cx="330" cy="360" r="330" fill="url(#h)" opacity=".5"/>'
-    b += f'<g transform="translate(60 80) scale(2.15)">{adapter()}</g>'
-    b += text(640, 172, 74, 'Brainstem', weight=700) + text(640, 250, 74, 'Adapter', weight=700)
-    b += text(640, 306, 31, 'An implant against endless stuns', '#a9b7ba')
-    b += text(640, 398, 25, 'Level', '#a9b7ba') + text(910, 398, 25, 'Stun up to', '#a9b7ba', anchor='end') + text(1190, 398, 25, 'Then immune for', '#a9b7ba', anchor='end')
-    b += f'<path d="M640 416 H1190" stroke="{DARK}" stroke-width="2"/>'
-    for n, (stun, immune) in enumerate(((3, 5), (2, 10), (1, 15))):
-        y = 474 + n * 66
-        b += text(640, y, 44, str(n + 1), weight=700) + text(910, y, 44, f'{stun} s', anchor='end') + text(1190, y, 44, f'{immune} s', GLOW, 700, 'end')
+    """the picture art/cover.png (1536x1024), cut to 16:9 from below, with the name of the mod"""
+    picture = base64.b64encode((ROOT / 'art/cover.png').read_bytes()).decode()
+    b = f'<image href="data:image/png;base64,{picture}" width="1536" height="1024"/>'
+    b += title(884, 394, 129, 'BRAINSTEM', '#f3ead9') + title(884, 550, 168, 'ADAPTER', '#43d0d3')
+    b += title(888, 630, 52, 'Stun me again. I dare you.', '#f0cf2e')
     return b
 
 
 def draw(path, size, source):
-    subprocess.run(['rsvg-convert', '-w', str(size), '-o', str(ROOT / path)], input=source.encode(), check=True)
+    subprocess.run(['rsvg-convert', '-w', str(size), '-o', str(ROOT / path)], input=source.encode(), check=True,
+                   env={**os.environ, 'PANGOCAIRO_BACKEND': 'fontconfig'})  # otherwise Impact is not found on macOS
 
 
 draw('mod/Textures/Things/Item/Health/BrainstemAdapter.png', 256, svg(256, 256, adapter()))
 draw('mod/About/ModIcon.png', 64, svg(256, 256, adapter()))
-draw('mod/About/Preview.png', 1280, svg(1280, 720, preview()))
+draw('mod/About/Preview.png', 1280, svg(1536, 864, preview()))
