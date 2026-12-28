@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>BrainstemAdapter</defName>
+    <label>brainstem adapter</label>
+    <description>Cut adaptive circuits out of dead mechanoids and make them into an implant that keeps its bearer from being stunned again and again.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>Bionics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>18.00</researchViewX>
+    <researchViewY>2.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>BrainstemAdapter</defName>
+    <label>brainstem adapter</label>
+    <description>After the first EMP pulse a mechanoid rebuilds its circuits, and the second no longer takes hold. People cannot do that: a stunned brain loses touch with the body, and every new blow starts it all over.\n\nThe adapter is such a circuit, cut from a dead mechanoid and grafted onto the brainstem. The moment the signal breaks off, it takes over the body, and for a while lets no new failure through. Surgeons swear that patients hear no thoughts but their own. Hardly anyone has complained.\n\nIt can be self-installed, and never removed. Another adapter upgrades it, up to three in all: one circuit takes over the body, two agree between themselves, three no longer wait for the brain to fail.\n\nIt keeps the weakness of mechanoids too: EMP gives the bearer brain shock.</description>
+    <descriptionHyperlinks>
+      <HediffDef>BrainstemAdapter</HediffDef>
+    </descriptionHyperlinks>
+    <techLevel>Spacer</techLevel>
+    <tradeability>Sellable</tradeability>
+    <graphicData>
+      <texPath>Things/Item/Health/HealthItem</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.80</drawSize>
+      <color>(120,160,170)</color>
+    </graphicData>
+    <thingCategories>
+      <li>BodyPartsBionic</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>1100</MarketValue>
+      <Mass>0.3</Mass>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <compClass>CompUsableImplant</compClass>
+        <useJob>UseItem</useJob>
+        <useLabel>Install brainstem adapter</useLabel>
+      </li>
+      <li Class="CompProperties_UseEffectInstallImplant">
+        <hediffDef>BrainstemAdapter</hediffDef>
+        <bodyPart>Brain</bodyPart>
+        <canUpgrade>true</canUpgrade>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <HediffDef ParentName="ImplantHediffBase">
+    <defName>BrainstemAdapter</defName>
+    <label>brainstem adapter</label>
+    <labelNoun>a brainstem adapter</labelNoun>
+    <description>A mechanoid circuit on the brainstem. When a blow cuts the brain off from the body, it takes over, and for a while lets no new stun through. EMP gives the bearer brain shock.</description>
+    <hediffClass>Hediff_Level</hediffClass>
+    <descriptionHyperlinks>
+      <ThingDef>BrainstemAdapter</ThingDef>
+    </descriptionHyperlinks>
+    <initialSeverity>1</initialSeverity>
+    <minSeverity>0</minSeverity>
+    <maxSeverity>3</maxSeverity>
+    <comps>
+      <li Class="BrainstemAdapter.HediffCompProperties_StunGuard">
+        <levels>
+          <li><maxStunTicks>180</maxStunTicks><immunityTicks>360</immunityTicks></li>
+          <li><maxStunTicks>120</maxStunTicks><immunityTicks>720</immunityTicks></li>
+          <li><maxStunTicks>60</maxStunTicks><immunityTicks>1200</immunityTicks></li>
+        </levels>
+      </li>
+      <li Class="HediffCompProperties_ReactOnDamage">
+        <damageDefIncoming>EMP</damageDefIncoming>
+        <createHediff>BrainShock</createHediff>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- a recipe of its own: a corpse cannot stand in a costList -->
+  <RecipeDef>
+    <defName>Make_BrainstemAdapter</defName>
+    <label>make brainstem adapter</label>
+    <description>Cut the adaptive circuit out of a dead mechanoid and make it into a brainstem adapter.</description>
+    <jobString>Making brainstem adapter.</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <workAmount>12000</workAmount>
+    <uiIconThing>BrainstemAdapter</uiIconThing>
+    <researchPrerequisite>BrainstemAdapter</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>8</Crafting>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter><categories><li>CorpsesMechanoid</li></categories></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories><li>CorpsesMechanoid</li></categories>
+      <thingDefs>
+        <li>Plasteel</li>
+        <li>ComponentSpacer</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories><li>CorpsesMechanoid</li></categories>
+      <thingDefs>
+        <li>Plasteel</li>
+        <li>ComponentSpacer</li>
+      </thingDefs>
+      <specialFiltersToDisallow>
+        <li MayRequire="Ludeon.RimWorld.Biotech">AllowCorpsesMechFriendly</li>
+      </specialFiltersToDisallow>
+    </defaultIngredientFilter>
+    <products>
+      <BrainstemAdapter>1</BrainstemAdapter>
+    </products>
+    <recipeUsers>
+      <li>FabricationBench</li>
+    </recipeUsers>
+  </RecipeDef>
+
+</Defs>
