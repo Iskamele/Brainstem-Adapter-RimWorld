@@ -19,10 +19,12 @@
   </loadAfter>
   <description>An implant against endless stuns. Mechanoids adapt to EMP after the first pulse; people never adapt to being stunned. The brainstem adapter, a circuit cut from a dead mechanoid, gives them the same trick: a stun is cut short, and for a while after it no other lands.
 
-Three levels, each needs one more adapter:
-1: stuns last up to 3 seconds, then 6 seconds of immunity
-2: up to 2 seconds, then 12 seconds
-3: up to 1 second, then 20 seconds
+Three levels, each takes one more adapter:
+1: a stun lasts up to 3 seconds, then 5 seconds of immunity
+2: up to 2 seconds, then 10 seconds
+3: up to 1 second, then 15 seconds
 
-The price: EMP gives the bearer brain shock.</description>
+The price: EMP gives the bearer brain shock.
+
+English and Ukrainian.</description>
 </ModMetaData>

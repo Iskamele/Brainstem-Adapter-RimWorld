@@ -61,7 +61,7 @@ namespace BrainstemAdapter
             Check("no implant: stuns go on", plain.stances.stunner.StunTicksLeft, 900);
             plain.stances.stunner.StopStun();
 
-            var cycles = new[] { (180, 360), (120, 720), (60, 1200) };
+            var cycles = new[] { (180, 300), (120, 600), (60, 900) };
             for (int level = 1; level <= 3; level++)
             {
                 var thing = (ThingWithComps)ThingMaker.MakeThing(item);
@@ -119,6 +119,12 @@ namespace BrainstemAdapter
             var made = GenRecipe.MakeRecipeProducts(recipe, plain, parts, mech.Corpse, bench).ToList();
             Check("recipe: makes one adapter", string.Join(",", made.Select(t => t.def.defName + " x" + t.stackCount)), "BrainstemAdapter x1");
             Check("sold by traders", item.tradeability.TraderCanSell(), false);
+
+            // a colony that uses all of the mod, for src/LoadTest
+            GenPlace.TryPlaceThing(ThingMaker.MakeThing(item), pawn.Position, pawn.Map, ThingPlaceMode.Near);
+            bench.billStack.AddBill(recipe.MakeNewBill());
+            Find.ResearchManager.FinishProject(recipe.researchPrerequisite);
+            GameDataSaveLoader.SaveGame("BrainstemAdapterTest");
         }
     }
 

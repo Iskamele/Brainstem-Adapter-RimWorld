@@ -2,3 +2,4 @@ bin/
 obj/
 .DS_Store
 /mod/1.7/Assemblies/
+/build/

@@ -1,0 +1,40 @@
+[h1]Brainstem Adapter[/h1]
+An implant against endless stuns.
+
+Mechanoids adapt to EMP after the first pulse. People never adapt to being stunned: every new blow starts it all over, and a crowd can hold a colonist down until they die. This implant gives people the mechanoids' own trick.
+
+[h2]What it does[/h2]
+[list]
+[*]A stun is cut short, and for a while after it no other lands.
+[*]Blows during the stun do not prolong it, and blows during the immunity do not prolong the immunity.
+[*]Works on stuns from hits and from abilities alike.
+[/list]
+
+[table]
+[tr][th]Level[/th][th]Stun up to[/th][th]Then immune for[/th][/tr]
+[tr][td]1[/td][td]3 s[/td][td]5 s[/td][/tr]
+[tr][td]2[/td][td]2 s[/td][td]10 s[/td][/tr]
+[tr][td]3[/td][td]1 s[/td][td]15 s[/td][/tr]
+[/table]
+
+[h2]How to get it[/h2]
+[list]
+[*]Research "brainstem adapter", after bionic replacements.
+[*]Make it at the fabrication bench: 1 dead mechanoid, 20 plasteel, 2 advanced components, Crafting 8.
+[*]A colonist installs it without a surgeon. Another adapter raises the level, up to three. It cannot be removed.
+[*]Traders do not sell it, and raiders do not come with it.
+[/list]
+
+[h2]The price[/h2]
+It is a mechanoid circuit, with a mechanoid's weakness: EMP gives the bearer brain shock. Mind your own grenades.
+
+[h2]Good to know[/h2]
+[list]
+[*]Needs Harmony. No DLC is needed.
+[*]Can be added to a running game.
+[*]Can be removed: the save loads, the implants, spare adapters and their bills are gone. The first load writes red errors to the log, which is expected. Keep a backup save anyway.
+[*]Tested together with Combat Extended, in a list of more than 200 mods.
+[*]It stops stuns only. Paralysis, unconsciousness and other effects that mods add in their own way still work.
+[*]The numbers are in 1.7/Defs/BrainstemAdapter.xml.
+[*]English and Ukrainian. MIT licence: translate it, patch it, build on it.
+[/list]

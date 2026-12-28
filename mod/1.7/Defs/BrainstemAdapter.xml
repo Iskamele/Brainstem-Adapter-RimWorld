@@ -28,10 +28,9 @@
     <techLevel>Spacer</techLevel>
     <tradeability>Sellable</tradeability>
     <graphicData>
-      <texPath>Things/Item/Health/HealthItem</texPath>
+      <texPath>Things/Item/Health/BrainstemAdapter</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>0.80</drawSize>
-      <color>(120,160,170)</color>
+      <drawSize>0.85</drawSize>
     </graphicData>
     <thingCategories>
       <li>BodyPartsBionic</li>
@@ -70,9 +69,9 @@
     <comps>
       <li Class="BrainstemAdapter.HediffCompProperties_StunGuard">
         <levels>
-          <li><maxStunTicks>180</maxStunTicks><immunityTicks>360</immunityTicks></li>
-          <li><maxStunTicks>120</maxStunTicks><immunityTicks>720</immunityTicks></li>
-          <li><maxStunTicks>60</maxStunTicks><immunityTicks>1200</immunityTicks></li>
+          <li><maxStunTicks>180</maxStunTicks><immunityTicks>300</immunityTicks></li>
+          <li><maxStunTicks>120</maxStunTicks><immunityTicks>600</immunityTicks></li>
+          <li><maxStunTicks>60</maxStunTicks><immunityTicks>900</immunityTicks></li>
         </levels>
       </li>
       <li Class="HediffCompProperties_ReactOnDamage">

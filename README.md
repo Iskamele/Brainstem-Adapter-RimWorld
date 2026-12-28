@@ -4,9 +4,9 @@ A RimWorld 1.7 mod: an implant that ends stuns early and gives a time of immunit
 
 | Level | A stun lasts up to | Immunity after it |
 |---|---|---|
-| 1 | 3 s | 6 s |
-| 2 | 2 s | 12 s |
-| 3 | 1 s | 20 s |
+| 1 | 3 s | 5 s |
+| 2 | 2 s | 10 s |
+| 3 | 1 s | 15 s |
 
 Each level takes one more adapter, made at the fabrication bench from a dead mechanoid, 20 plasteel and 2 advanced components. Research: brainstem adapter, after bionic replacements. EMP gives the bearer brain shock.
 
@@ -17,3 +17,9 @@ dotnet build src/BrainstemAdapter -c Release   # into mod/1.7/Assemblies
 dotnet test src/BrainstemAdapter.Tests
 zsh tools/verify.sh                            # in the game, on a test map (macOS)
 ```
+
+`tools/verify.sh` runs four steps: the game without DLC, with all of them, a saved colony loaded again, and the same colony without the mod. `zsh tools/verify.sh full` takes the player's own mod list.
+
+`python3 art/make.py` draws the texture, the icon and the preview. Texts for the Workshop are in `workshop/`.
+
+MIT licence.
