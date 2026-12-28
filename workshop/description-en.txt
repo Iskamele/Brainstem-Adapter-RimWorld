@@ -28,6 +28,9 @@ Mechanoids adapt to EMP after the first pulse. People never adapt to being stunn
 [h2]The price[/h2]
 It is a mechanoid circuit, with a mechanoid's weakness: EMP gives the bearer brain shock. Mind your own grenades.
 
+[h2]Balance[/h2]
+There are no settings, and that is on purpose: the implant is meant to be one fixed trade-off, not a slider. I may change the numbers in updates as I see fit. Feedback from your raids is welcome. If you want your own numbers, they are in 1.7/Defs/BrainstemAdapter.xml; an update will overwrite your changes there, so keep them in a patch of your own.
+
 [h2]Good to know[/h2]
 [list]
 [*]Needs Harmony. No DLC is needed.
@@ -35,6 +38,5 @@ It is a mechanoid circuit, with a mechanoid's weakness: EMP gives the bearer bra
 [*]Can be removed: the save loads, the implants, spare adapters and their bills are gone. The first load writes red errors to the log, which is expected. Keep a backup save anyway.
 [*]Tested together with Combat Extended, in a list of more than 200 mods.
 [*]It stops stuns only. Paralysis, unconsciousness and other effects that mods add in their own way still work.
-[*]The numbers are in 1.7/Defs/BrainstemAdapter.xml.
 [*]English and Ukrainian. MIT licence: translate it, patch it, build on it.
 [/list]

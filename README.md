@@ -10,7 +10,7 @@ A RimWorld 1.7 mod: an implant that ends stuns early and gives a time of immunit
 
 Each level takes one more adapter, made at the fabrication bench from a dead mechanoid, 20 plasteel and 2 advanced components. Research: brainstem adapter, after bionic replacements. EMP gives the bearer brain shock.
 
-The numbers are in `mod/1.7/Defs/BrainstemAdapter.xml`.
+The numbers are in `mod/1.7/Defs/BrainstemAdapter.xml`. There are no settings on purpose, and the balance may change in updates.
 
 ```bash
 dotnet build src/BrainstemAdapter -c Release   # into mod/1.7/Assemblies
