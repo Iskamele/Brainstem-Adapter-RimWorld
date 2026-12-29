@@ -1,5 +1,5 @@
-[h1]Brainstem Adapter[/h1]
-An implant against endless stuns.
+[h1]Stun Resistance Implant: Brainstem Adapter[/h1]
+[b]No more stunlock.[/b] An anti-stun implant that gives your colonists stun resistance, and a short stun immunity after every stun.
 
 Mechanoids adapt to EMP after the first pulse. People never adapt to being stunned: every new blow starts it all over, and a crowd can hold a colonist down until they die. This implant gives people the mechanoids' own trick.
 
@@ -25,6 +25,9 @@ Mechanoids adapt to EMP after the first pulse. People never adapt to being stunn
 [*]Installed by surgery. One more adapter and one more surgery raise the level, up to three. The surgeon needs Medicine 8 for level 1, 12 for level 2 and 16 for level 3. Each surgery can fail, and this is the brain: a bad failure kills. The implant cannot be removed.
 [*]Traders do not sell it, and raiders do not come with it.
 [/list]
+
+[h2]Is this full stun immunity?[/h2]
+No, and on purpose. The first stun still lands, only shorter; the stun immunity comes after it and runs out. A bearer can be stunned, but not stunlocked.
 
 [h2]The price[/h2]
 It is a mechanoid circuit, with a mechanoid's weakness: EMP gives the bearer brain shock. Mind your own grenades.

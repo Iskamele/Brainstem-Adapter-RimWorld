@@ -23,6 +23,7 @@ def picture():
 def preview():
     """the picture art/cover.png (1536x1024), cut to 16:9 from below, with the name of the mod"""
     b = picture()
+    b += title(887, 262, 52, 'STUN RESISTANCE IMPLANT', '#f3ead9')
     b += title(884, 394, 129, 'BRAINSTEM', '#f3ead9') + title(884, 550, 168, 'ADAPTER', '#43d0d3')
     b += title(888, 630, 52, 'Stun me again. I dare you.', '#f0cf2e')
     return b

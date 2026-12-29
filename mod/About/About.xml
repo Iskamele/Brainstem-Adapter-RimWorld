@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <packageId>iskamele.brainstemadapter</packageId>
-  <name>Brainstem Adapter</name>
+  <name>Stun Resistance Implant: Brainstem Adapter</name>
   <author>Iskamele</author>
   <supportedVersions>
     <li>1.7</li>
@@ -17,7 +17,9 @@
     <li>brrainz.harmony</li>
     <li>ludeon.rimworld</li>
   </loadAfter>
-  <description>An implant against endless stuns. Mechanoids adapt to EMP after the first pulse; people never adapt to being stunned. The brainstem adapter, a circuit cut from a dead mechanoid, gives them the same trick: a stun is cut short, and for a while after it no other lands.
+  <description>No more stunlock: an anti-stun implant that gives colonists stun resistance and a short stun immunity after every stun.
+
+Mechanoids adapt to EMP after the first pulse; people never adapt to being stunned. The brainstem adapter, a circuit cut from a dead mechanoid, gives them the same trick: a stun is cut short, and for a while after it no other lands.
 
 Installed by surgery. Three levels, each takes one more adapter and one more surgery:
 1: a stun lasts up to 3 seconds, then 5 seconds of immunity
