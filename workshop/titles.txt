@@ -1,0 +1,11 @@
+en	Stun Resistance Implant: Brainstem Adapter
+zh-CN	抗击晕植入体 | Stun Resistance Implant: Brainstem Adapter
+zh-TW	抗暈眩植入體 | Stun Resistance Implant: Brainstem Adapter
+ja	スタン耐性インプラント | Stun Resistance Implant: Brainstem Adapter
+ko	기절 저항 임플란트 | Stun Resistance Implant: Brainstem Adapter
+de	Implantat gegen Betäubung | Stun Resistance Implant: Brainstem Adapter
+fr	Implant anti-étourdissement | Stun Resistance Implant: Brainstem Adapter
+es	Implante contra el aturdimiento | Stun Resistance Implant: Brainstem Adapter
+pt-BR	Implante contra atordoamento | Stun Resistance Implant: Brainstem Adapter
+pl	Implant przeciw ogłuszeniu | Stun Resistance Implant: Brainstem Adapter
+tr	Sersemleme Direnci İmplantı | Stun Resistance Implant: Brainstem Adapter

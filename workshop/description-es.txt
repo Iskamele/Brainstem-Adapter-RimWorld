@@ -1,0 +1,36 @@
+[b]Se acabó morir aturdido.[/b] Un implante que da a tus colonos resistencia al aturdimiento y una breve inmunidad después de cada aturdimiento.
+
+Los mecanoides se adaptan al PEM tras el primer pulso. Las personas nunca se adaptan al aturdimiento, así que un grupo de enemigos puede inmovilizar a un colono hasta matarlo. Este implante da a las personas el truco de los mecanoides.
+
+[table]
+[tr][th]Nivel[/th][th]Aturdimiento máximo[/th][th]Inmunidad posterior[/th][th]Medicina del cirujano[/th][/tr]
+[tr][td]1[/td][td]3 s[/td][td]5 s[/td][td]8[/td][/tr]
+[tr][td]2[/td][td]2 s[/td][td]10 s[/td][td]12[/td][/tr]
+[tr][td]3[/td][td]1 s[/td][td]15 s[/td][td]16[/td][/tr]
+[/table]
+
+No es inmunidad total, y es a propósito: el primer aturdimiento sigue funcionando, solo que dura menos. Los golpes siguientes no alargan ni el aturdimiento ni la inmunidad. El registro de combate indica cuándo una explosión no ha logrado aturdir.
+
+[h2]De dónde viene el aturdimiento[/h2]
+En el juego base, sobre todo de armas contundentes, ataques sorpresa y habilidades psíquicas: ahí el implante es un pequeño seguro. Brilla con mods que añaden explosiones aturdidoras y mecanoides, como Dead Man's Switch. Los aturdimientos de Vanilla Psycasts Expanded también se acortan y se bloquean.
+
+[h2]Cómo conseguirlo[/h2]
+[list]
+[*]Se investiga después de la biónica.
+[*]Mesa de ensamblaje, fabricación 8: 1 mecanoide muerto, 20 de plastiacero, 2 componentes avanzados.
+[*]Cada nivel requiere un adaptador más y una operación más. Es el cerebro: un fallo grave mata.
+[*]No se puede extraer. Ni los comerciantes ni los asaltantes lo llevan.
+[/list]
+[b]El precio:[/b] el PEM provoca una conmoción cerebral al portador. Cuidado con tus propias granadas.
+
+[h2]Equilibrio[/h2]
+No hay ajustes, y es a propósito: es un compromiso fijo, no un control deslizante. Puedo cambiar los valores en las actualizaciones según mi criterio. Cuéntame cómo te funciona en los asaltos.
+
+[h2]Conviene saber[/h2]
+[list]
+[*]Requiere Harmony. No necesita ningún DLC.
+[*]Se puede añadir a una partida en curso. Al quitar el mod, la partida carga sin los implantes y muestra errores rojos una sola vez; guarda una copia.
+[*]Probado con Combat Extended, en una lista de más de 200 mods.
+[*]Solo protege del aturdimiento, no de la parálisis ni de otros efectos de mods.
+[*]Por ahora, los textos del juego están solo en inglés y ucraniano. Licencia MIT, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]código en GitHub[/url].
+[/list]

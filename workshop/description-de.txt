@@ -1,0 +1,36 @@
+[b]Schluss mit der Dauerbetäubung.[/b] Ein Implantat, das deinen Kolonisten Widerstand gegen Betäubung gibt und sie nach jeder Betäubung kurz dagegen immun macht.
+
+Mechanoiden passen sich nach dem ersten Impuls an EMP an. Menschen gewöhnen sich nie an Betäubung, deshalb kann eine Übermacht einen Kolonisten festhalten, bis er stirbt. Dieses Implantat gibt Menschen den Trick der Mechanoiden.
+
+[table]
+[tr][th]Stufe[/th][th]Betäubung höchstens[/th][th]Danach immun[/th][th]Medizin des Chirurgen[/th][/tr]
+[tr][td]1[/td][td]3 s[/td][td]5 s[/td][td]8[/td][/tr]
+[tr][td]2[/td][td]2 s[/td][td]10 s[/td][td]12[/td][/tr]
+[tr][td]3[/td][td]1 s[/td][td]15 s[/td][td]16[/td][/tr]
+[/table]
+
+Es ist absichtlich keine völlige Immunität: Die erste Betäubung trifft weiterhin, nur kürzer. Weitere Treffer verlängern weder die Betäubung noch die Immunität. Das Kampfprotokoll zeigt, wenn eine Explosion nicht betäuben konnte.
+
+[h2]Woher Betäubung kommt[/h2]
+Im Grundspiel meist von stumpfen Waffen, Überraschungsangriffen und Psi-Kräften; dort ist das Implantat eine kleine Versicherung. Seine Stärke zeigt es mit Mods, die betäubende Explosionen und Mechanoiden hinzufügen, etwa Dead Man's Switch. Betäubungen aus Vanilla Psycasts Expanded werden ebenfalls verkürzt und blockiert.
+
+[h2]So bekommst du es[/h2]
+[list]
+[*]Forschung nach „Bionik“.
+[*]Fabrikationstisch, Handwerk 8: 1 toter Mechanoid, 20 Plastahl, 2 Hightech-Bauteile.
+[*]Jede Stufe kostet einen weiteren Adapter und eine weitere Operation. Es geht ums Gehirn: Ein schwerer Fehlschlag ist tödlich.
+[*]Es kann nicht entfernt werden. Händler und Angreifer haben es nicht dabei.
+[/list]
+[b]Der Preis:[/b] EMP löst beim Träger einen Hirnschock aus. Vorsicht mit den eigenen Granaten.
+
+[h2]Balance[/h2]
+Es gibt absichtlich keine Einstellungen: Das ist ein fester Kompromiss, kein Schieberegler. Die Werte kann ich in Updates nach eigenem Ermessen ändern. Berichte gern, wie es sich in deinen Überfällen schlägt.
+
+[h2]Gut zu wissen[/h2]
+[list]
+[*]Benötigt Harmony. Kein DLC nötig.
+[*]Kann in ein laufendes Spiel eingefügt werden. Nach dem Entfernen lädt der Spielstand ohne die Implantate und zeigt einmal rote Fehler; lege eine Sicherung an.
+[*]Getestet mit Combat Extended in einer Liste mit über 200 Mods.
+[*]Schützt nur vor Betäubung, nicht vor Lähmung oder anderen Effekten von Mods.
+[*]Texte im Spiel bisher nur auf Englisch und Ukrainisch. MIT-Lizenz, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]Quellcode auf GitHub[/url].
+[/list]

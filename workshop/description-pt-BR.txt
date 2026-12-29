@@ -1,0 +1,36 @@
+[b]Chega de morrer atordoado.[/b] Um implante que dá aos seus colonos resistência a atordoamento e uma breve imunidade depois de cada atordoamento.
+
+Os mecanoides se adaptam ao PEM depois do primeiro pulso. As pessoas nunca se adaptam ao atordoamento, então um grupo de inimigos pode imobilizar um colono até a morte. Este implante dá às pessoas o truque dos mecanoides.
+
+[table]
+[tr][th]Nível[/th][th]Atordoamento máximo[/th][th]Imunidade depois[/th][th]Medicina do cirurgião[/th][/tr]
+[tr][td]1[/td][td]3 s[/td][td]5 s[/td][td]8[/td][/tr]
+[tr][td]2[/td][td]2 s[/td][td]10 s[/td][td]12[/td][/tr]
+[tr][td]3[/td][td]1 s[/td][td]15 s[/td][td]16[/td][/tr]
+[/table]
+
+Não é imunidade total, e isso é proposital: o primeiro atordoamento ainda funciona, só que dura menos. Os golpes seguintes não prolongam nem o atordoamento nem a imunidade. O registro de combate mostra quando uma explosão não conseguiu atordoar.
+
+[h2]De onde vem o atordoamento[/h2]
+No jogo base, principalmente de armas contundentes, ataques surpresa e poderes psíquicos: nesse caso o implante é um pequeno seguro. Ele brilha com mods que adicionam explosões atordoantes e mecanoides, como Dead Man's Switch. Os atordoamentos de Vanilla Psycasts Expanded também são encurtados e bloqueados.
+
+[h2]Como obter[/h2]
+[list]
+[*]Pesquisa disponível depois das substituições biônicas.
+[*]Bancada de fabricação, Fabricação 8: 1 mecanoide morto, 20 de plastiaço, 2 componentes avançados.
+[*]Cada nível exige mais um adaptador e mais uma cirurgia. É o cérebro: uma falha grave mata.
+[*]Não pode ser removido. Comerciantes e invasores não o carregam.
+[/list]
+[b]O preço:[/b] o PEM causa choque cerebral no portador. Cuidado com as suas próprias granadas.
+
+[h2]Balanceamento[/h2]
+Não há configurações, de propósito: é uma troca fixa, não um controle deslizante. Posso mudar os valores nas atualizações a meu critério. Conte como ele se saiu nos seus ataques.
+
+[h2]Bom saber[/h2]
+[list]
+[*]Requer Harmony. Nenhuma DLC é necessária.
+[*]Pode ser adicionado a um jogo em andamento. Sem o mod, o save carrega sem os implantes e mostra erros vermelhos uma única vez; faça um backup.
+[*]Testado com Combat Extended, em uma lista com mais de 200 mods.
+[*]Protege apenas contra atordoamento, não contra paralisia nem outros efeitos de mods.
+[*]Por enquanto, os textos no jogo estão só em inglês e ucraniano. Licença MIT, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]código no GitHub[/url].
+[/list]

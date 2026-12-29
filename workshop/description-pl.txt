@@ -1,0 +1,36 @@
+[b]Koniec z ogłuszaniem na śmierć.[/b] Implant, który daje kolonistom odporność na ogłuszenie, a po każdym ogłuszeniu krótki czas pełnej ochrony.
+
+Mechanoidy przystosowują się do EMP po pierwszym impulsie. Ludzie nigdy nie przystosowują się do ogłuszenia, więc grupa wrogów może unieruchomić kolonistę aż do śmierci. Ten implant daje ludziom sztuczkę mechanoidów.
+
+[table]
+[tr][th]Poziom[/th][th]Ogłuszenie najwyżej[/th][th]Potem ochrona[/th][th]Umiejętności medyczne chirurga[/th][/tr]
+[tr][td]1[/td][td]3 s[/td][td]5 s[/td][td]8[/td][/tr]
+[tr][td]2[/td][td]2 s[/td][td]10 s[/td][td]12[/td][/tr]
+[tr][td]3[/td][td]1 s[/td][td]15 s[/td][td]16[/td][/tr]
+[/table]
+
+To celowo nie jest całkowita odporność: pierwsze ogłuszenie nadal działa, tylko trwa krócej. Kolejne ciosy nie przedłużają ani ogłuszenia, ani ochrony. Dziennik walki pokazuje, kiedy wybuch nie zdołał ogłuszyć.
+
+[h2]Skąd bierze się ogłuszenie[/h2]
+W podstawowej grze głównie z broni obuchowej, ataków z zaskoczenia i zdolności psionicznych: tam implant to małe ubezpieczenie. Pełnię możliwości pokazuje z modami, które dodają ogłuszające wybuchy i mechanoidy, na przykład Dead Man's Switch. Ogłuszenia z Vanilla Psycasts Expanded również skraca i blokuje.
+
+[h2]Jak go zdobyć[/h2]
+[list]
+[*]Badanie dostępne po zamiennikach bionicznych.
+[*]Stół produkcyjny, rzemieślnictwo 8: 1 martwy mechanoid, 20 superstali, 2 zaawansowane komponenty.
+[*]Każdy poziom wymaga kolejnego adaptera i kolejnej operacji. To mózg: poważne niepowodzenie zabija.
+[*]Nie można go usunąć. Handlarze i najeźdźcy go nie mają.
+[/list]
+[b]Cena:[/b] EMP wywołuje u nosiciela szok mózgu. Uważaj na własne granaty.
+
+[h2]Balans[/h2]
+Celowo nie ma ustawień: to jeden stały kompromis, a nie suwak. W aktualizacjach mogę zmieniać wartości według własnego uznania. Chętnie przeczytam, jak sprawdza się w waszych najazdach.
+
+[h2]Warto wiedzieć[/h2]
+[list]
+[*]Wymaga Harmony. Żadne DLC nie jest potrzebne.
+[*]Można dodać do trwającej gry. Po usunięciu moda zapis wczyta się bez implantów i raz pokaże czerwone błędy; zrób kopię zapasową.
+[*]Przetestowano z Combat Extended, na liście ponad 200 modów.
+[*]Chroni tylko przed ogłuszeniem, nie przed paraliżem ani innymi efektami modów.
+[*]Teksty w grze są na razie tylko po angielsku i ukraińsku. Licencja MIT, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]kod na GitHubie[/url].
+[/list]

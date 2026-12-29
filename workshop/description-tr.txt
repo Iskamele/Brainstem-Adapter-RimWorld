@@ -1,0 +1,36 @@
+[b]Sersemleyerek ölmeye son.[/b] Kolonicilerinize sersemleme direnci, her sersemlemeden sonra da kısa süreli bağışıklık veren bir implant.
+
+Mekanoitler ilk darbeden sonra EMP'ye uyum sağlar. İnsanlar ise sersemlemeye asla uyum sağlamaz; bu yüzden kalabalık bir düşman grubu bir koloniciyi ölene kadar hareketsiz bırakabilir. Bu implant, mekanoitlerin numarasını insanlara verir.
+
+[table]
+[tr][th]Seviye[/th][th]En uzun sersemleme[/th][th]Ardından bağışıklık[/th][th]Cerrahın tıbbi becerisi[/th][/tr]
+[tr][td]1[/td][td]3 sn[/td][td]5 sn[/td][td]8[/td][/tr]
+[tr][td]2[/td][td]2 sn[/td][td]10 sn[/td][td]12[/td][/tr]
+[tr][td]3[/td][td]1 sn[/td][td]15 sn[/td][td]16[/td][/tr]
+[/table]
+
+Bilerek tam bağışıklık vermez: ilk sersemleme yine etki eder, yalnızca daha kısa sürer. Sonraki darbeler ne sersemlemeyi ne de bağışıklığı uzatır. Bir patlama sersemletemediğinde bu, savaş günlüğünde yazar.
+
+[h2]Sersemleme nereden gelir[/h2]
+Temel oyunda çoğunlukla künt silahlardan, sürpriz saldırılardan ve psişik güçlerden gelir; orada implant küçük bir sigortadır. Asıl gücünü, Dead Man's Switch gibi sersemletici patlamalar ve mekanoitler ekleyen modlarla gösterir. Vanilla Psycasts Expanded kaynaklı sersemlemeler de kısaltılır ve engellenir.
+
+[h2]Nasıl elde edilir[/h2]
+[list]
+[*]Biyonik protezlerden sonra araştırılır.
+[*]Fabrikasyon tezgâhı, zanaat 8: 1 ölü mekanoit, 20 çelastik, 2 gelişmiş bileşen.
+[*]Her seviye bir adaptör ve bir ameliyat daha ister. Söz konusu olan beyin: ağır bir başarısızlık öldürür.
+[*]Çıkarılamaz. Tüccarlar ve akıncılar taşımaz.
+[/list]
+[b]Bedeli:[/b] EMP, taşıyıcıda beyin şokuna yol açar. Kendi el bombalarınıza dikkat edin.
+
+[h2]Denge[/h2]
+Bilerek ayar koymadım: bu sabit bir ödünleşim, kaydırma çubuğu değil. Güncellemelerde değerleri kendi takdirime göre değiştirebilirim. Baskınlarda nasıl iş gördüğünü yazarsanız sevinirim.
+
+[h2]Bilmekte fayda var[/h2]
+[list]
+[*]Harmony gerekir. DLC gerekmez.
+[*]Devam eden bir oyuna eklenebilir. Mod kaldırılınca kayıt implantlar olmadan yüklenir ve bir kez kırmızı hatalar gösterir; yedek alın.
+[*]Combat Extended ile, 200'den fazla modluk bir listede denendi.
+[*]Yalnızca sersemlemeyi önler; felci veya diğer mod etkilerini önlemez.
+[*]Oyun içi metinler şimdilik yalnızca İngilizce ve Ukraynacadır. MIT lisansı, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]GitHub'da kaynak kodu[/url].
+[/list]

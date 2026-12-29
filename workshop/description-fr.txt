@@ -1,0 +1,36 @@
+[b]Fini les étourdissements à répétition.[/b] Un implant qui donne à vos colons une résistance à l'étourdissement, puis une courte immunité après chaque étourdissement.
+
+Les mécanoïdes s'adaptent aux IEM dès la première impulsion. Les humains, eux, ne s'adaptent jamais à l'étourdissement : un groupe d'ennemis peut immobiliser un colon jusqu'à sa mort. Cet implant donne aux humains l'astuce des mécanoïdes.
+
+[table]
+[tr][th]Niveau[/th][th]Étourdissement max.[/th][th]Puis immunité[/th][th]Médecine du chirurgien[/th][/tr]
+[tr][td]1[/td][td]3 s[/td][td]5 s[/td][td]8[/td][/tr]
+[tr][td]2[/td][td]2 s[/td][td]10 s[/td][td]12[/td][/tr]
+[tr][td]3[/td][td]1 s[/td][td]15 s[/td][td]16[/td][/tr]
+[/table]
+
+Ce n'est volontairement pas une immunité totale : le premier étourdissement passe toujours, mais il dure moins longtemps. Les coups suivants ne prolongent ni l'étourdissement ni l'immunité. Le journal de combat indique quand une explosion n'a pas réussi à étourdir.
+
+[h2]D'où viennent les étourdissements[/h2]
+Dans le jeu de base, surtout des armes contondantes, des attaques surprises et des pouvoirs psychiques : l'implant y est une petite assurance. Il donne toute sa mesure avec les mods qui ajoutent des explosions étourdissantes et des mécanoïdes, comme Dead Man's Switch. Les étourdissements de Vanilla Psycasts Expanded sont eux aussi raccourcis et bloqués.
+
+[h2]Comment l'obtenir[/h2]
+[list]
+[*]Recherche disponible après les prothèses bioniques.
+[*]Atelier de fabrication, artisanat 8 : 1 carcasse de mécanoïde, 20 plastacier, 2 composants avancés.
+[*]Chaque niveau demande un adaptateur et une opération de plus. Il s'agit du cerveau : un échec grave est mortel.
+[*]Il ne peut pas être retiré. Les marchands et les pillards n'en ont pas.
+[/list]
+[b]Le prix à payer :[/b] une IEM provoque un choc cérébral chez le porteur. Attention à vos propres grenades.
+
+[h2]Équilibrage[/h2]
+Aucun réglage, et c'est voulu : c'est un compromis fixe, pas un curseur. Je peux modifier les valeurs dans les mises à jour, à ma discrétion. Vos retours après les raids sont les bienvenus.
+
+[h2]Bon à savoir[/h2]
+[list]
+[*]Nécessite Harmony. Aucun DLC requis.
+[*]Peut être ajouté à une partie en cours. Après le retrait du mod, la sauvegarde se charge sans les implants, avec des erreurs rouges une seule fois ; gardez une copie.
+[*]Testé avec Combat Extended, dans une liste de plus de 200 mods.
+[*]Ne protège que de l'étourdissement, pas de la paralysie ni des autres effets de mods.
+[*]Textes en jeu pour l'instant en anglais et en ukrainien seulement. Licence MIT, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]code source sur GitHub[/url].
+[/list]
