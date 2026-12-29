@@ -1,49 +1,36 @@
-[h1]Stun Resistance Implant: Brainstem Adapter[/h1]
-[b]No more stunlock.[/b] An anti-stun implant that gives your colonists stun resistance, and a short stun immunity after every stun.
+[b]No more stunlock.[/b] An anti-stun implant: stun resistance for your colonists, and a short stun immunity after every stun.
 
-Mechanoids adapt to EMP after the first pulse. People never adapt to being stunned: every new blow starts it all over, and a crowd can hold a colonist down until they die. This implant gives people the mechanoids' own trick.
-
-[h2]What it does[/h2]
-[list]
-[*]A stun is cut short, and for a while after it no other lands.
-[*]Blows during the stun do not prolong it, and blows during the immunity do not prolong the immunity.
-[*]Works on stuns from hits and from abilities alike.
-[*]The battle log tells when a blast failed to stun the bearer.
-[/list]
+Mechanoids adapt to EMP after the first pulse. People never adapt to being stunned, so a crowd can hold a colonist down until they die. This implant gives people the mechanoids' own trick.
 
 [table]
-[tr][th]Level[/th][th]Stun up to[/th][th]Then immune for[/th][/tr]
-[tr][td]1[/td][td]3 s[/td][td]5 s[/td][/tr]
-[tr][td]2[/td][td]2 s[/td][td]10 s[/td][/tr]
-[tr][td]3[/td][td]1 s[/td][td]15 s[/td][/tr]
+[tr][th]Level[/th][th]Stun up to[/th][th]Then immune for[/th][th]Surgeon's Medicine[/th][/tr]
+[tr][td]1[/td][td]3 s[/td][td]5 s[/td][td]8[/td][/tr]
+[tr][td]2[/td][td]2 s[/td][td]10 s[/td][td]12[/td][/tr]
+[tr][td]3[/td][td]1 s[/td][td]15 s[/td][td]16[/td][/tr]
 [/table]
 
+It is not full stun immunity, on purpose: the first stun still lands, only shorter. Further blows prolong neither the stun nor the immunity. The battle log tells when a blast failed to stun.
+
 [h2]Where stuns come from[/h2]
-In the base game they come mostly from blunt weapons, surprise attacks in melee and psycasts, so there the implant is a small insurance. It shines with mods that add stunning blasts and stunning mechanoids, such as Dead Man's Switch.
+In the base game, mostly from blunt weapons, surprise attacks and psycasts: there the implant is a small insurance. It shines with mods that add stunning blasts and mechanoids, such as Dead Man's Switch.
 
 [h2]How to get it[/h2]
 [list]
-[*]Research "brainstem adapter", after bionic replacements.
-[*]Make it at the fabrication bench: 1 dead mechanoid, 20 plasteel, 2 advanced components, Crafting 8.
-[*]Installed by surgery. One more adapter and one more surgery raise the level, up to three. The surgeon needs Medicine 8 for level 1, 12 for level 2 and 16 for level 3. Each surgery can fail, and this is the brain: a bad failure kills. The implant cannot be removed.
-[*]Traders do not sell it, and raiders do not come with it.
+[*]Research it after bionic replacements.
+[*]Fabrication bench, Crafting 8: 1 dead mechanoid, 20 plasteel, 2 advanced components.
+[*]Each level takes one more adapter and one more surgery. This is the brain: a bad failure kills.
+[*]It cannot be removed. Traders and raiders do not carry it.
 [/list]
-
-[h2]Is this full stun immunity?[/h2]
-No, and on purpose. The first stun still lands, only shorter; the stun immunity comes after it and runs out. A bearer can be stunned, but not stunlocked.
-
-[h2]The price[/h2]
-It is a mechanoid circuit, with a mechanoid's weakness: EMP gives the bearer brain shock. Mind your own grenades.
+[b]The price:[/b] EMP gives the bearer brain shock. Mind your own grenades.
 
 [h2]Balance[/h2]
-There are no settings, and that is on purpose: the implant is meant to be one fixed trade-off, not a slider. I may change the numbers in updates as I see fit. Feedback from your raids is welcome. If you want your own numbers, they are in 1.7/Defs/BrainstemAdapter.xml; an update will overwrite your changes there, so keep them in a patch of your own.
+No settings, on purpose: it is one fixed trade-off, not a slider. I may change the numbers in updates as I see fit. Feedback from your raids is welcome.
 
 [h2]Good to know[/h2]
 [list]
-[*]Needs Harmony. No DLC is needed.
-[*]Can be added to a running game.
-[*]Can be removed: the save loads, the implants, spare adapters and their bills are gone. The first load writes red errors to the log, which is expected. Keep a backup save anyway.
-[*]Tested together with Combat Extended, in a list of more than 200 mods.
-[*]It stops stuns only. Paralysis, unconsciousness and other effects that mods add in their own way still work.
-[*]English and Ukrainian. MIT licence: translate it, patch it, build on it. [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]Source on GitHub[/url].
+[*]Needs Harmony. No DLC needed.
+[*]Safe to add to a running game. After removal the save loads without the implants, with red errors once; keep a backup.
+[*]Tested with Combat Extended, in a list of 200+ mods.
+[*]Stops stuns only, not paralysis or other effects of mods.
+[*]English and Ukrainian. MIT licence, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]source on GitHub[/url].
 [/list]
