@@ -3,6 +3,7 @@
   <packageId>iskamele.brainstemadapter</packageId>
   <name>Stun Resistance Implant: Brainstem Adapter</name>
   <author>Iskamele</author>
+  <url>https://github.com/Iskamele/Brainstem-Adapter-RimWorld</url>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>

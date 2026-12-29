@@ -1,5 +1,7 @@
 # Stun Resistance Implant: Brainstem Adapter
 
+![Stun Resistance](mod/About/Preview.png)
+
 A RimWorld 1.7 mod: an implant that ends stuns early and gives a time of immunity after them. English and Ukrainian.
 
 | Level | A stun lasts up to | Immunity after it | Surgeon's Medicine |

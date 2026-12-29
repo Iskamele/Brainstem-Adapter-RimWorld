@@ -42,5 +42,5 @@ There are no settings, and that is on purpose: the implant is meant to be one fi
 [*]Can be removed: the save loads, the implants, spare adapters and their bills are gone. The first load writes red errors to the log, which is expected. Keep a backup save anyway.
 [*]Tested together with Combat Extended, in a list of more than 200 mods.
 [*]It stops stuns only. Paralysis, unconsciousness and other effects that mods add in their own way still work.
-[*]English and Ukrainian. MIT licence: translate it, patch it, build on it.
+[*]English and Ukrainian. MIT licence: translate it, patch it, build on it. [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]Source on GitHub[/url].
 [/list]
