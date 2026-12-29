@@ -18,6 +18,9 @@ Mechanoids adapt to EMP after the first pulse. People never adapt to being stunn
 [tr][td]3[/td][td]1 s[/td][td]15 s[/td][/tr]
 [/table]
 
+[h2]Where stuns come from[/h2]
+In the base game they come mostly from blunt weapons, surprise attacks in melee and psycasts, so there the implant is a small insurance. It shines with mods that add stunning blasts and stunning mechanoids, such as Dead Man's Switch.
+
 [h2]How to get it[/h2]
 [list]
 [*]Research "brainstem adapter", after bionic replacements.
