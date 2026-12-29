@@ -12,7 +12,7 @@ Mechanoids adapt to EMP after the first pulse. People never adapt to being stunn
 It is not full stun immunity, on purpose: the first stun still lands, only shorter. Further blows prolong neither the stun nor the immunity. The battle log tells when a blast failed to stun.
 
 [h2]Where stuns come from[/h2]
-In the base game, mostly from blunt weapons, surprise attacks and psycasts: there the implant is a small insurance. It shines with mods that add stunning blasts and mechanoids, such as Dead Man's Switch.
+In the base game, mostly from blunt weapons, surprise attacks and psycasts: there the implant is a small insurance. It shines with mods that add stunning blasts and mechanoids, such as Dead Man's Switch. Stuns from Vanilla Psycasts Expanded are cut short and blocked too.
 
 [h2]How to get it[/h2]
 [list]
