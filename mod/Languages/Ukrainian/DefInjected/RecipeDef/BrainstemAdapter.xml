@@ -3,4 +3,13 @@
   <Make_BrainstemAdapter.label>виготовити стовбуровий адаптер</Make_BrainstemAdapter.label>
   <Make_BrainstemAdapter.description>Вирізати адаптивний контур із мертвого механоїда й зробити з нього стовбуровий адаптер.</Make_BrainstemAdapter.description>
   <Make_BrainstemAdapter.jobString>Виготовляє стовбуровий адаптер.</Make_BrainstemAdapter.jobString>
+  <InstallBrainstemAdapter.label>встановити стовбуровий адаптер</InstallBrainstemAdapter.label>
+  <InstallBrainstemAdapter.description>Встановити стовбуровий адаптер. Вилучити його вже не можна.</InstallBrainstemAdapter.description>
+  <InstallBrainstemAdapter.jobString>Встановлює стовбуровий адаптер.</InstallBrainstemAdapter.jobString>
+  <UpgradeBrainstemAdapter2.label>поліпшити стовбуровий адаптер до рівня 2</UpgradeBrainstemAdapter2.label>
+  <UpgradeBrainstemAdapter2.description>Приєднати до встановленого адаптера ще один: оглушення минатиме швидше, а імунітет після нього триватиме довше.</UpgradeBrainstemAdapter2.description>
+  <UpgradeBrainstemAdapter2.jobString>Поліпшує стовбуровий адаптер.</UpgradeBrainstemAdapter2.jobString>
+  <UpgradeBrainstemAdapter3.label>поліпшити стовбуровий адаптер до рівня 3</UpgradeBrainstemAdapter3.label>
+  <UpgradeBrainstemAdapter3.description>Приєднати до встановленого адаптера ще один: оглушення минатиме швидше, а імунітет після нього триватиме довше.</UpgradeBrainstemAdapter3.description>
+  <UpgradeBrainstemAdapter3.jobString>Поліпшує стовбуровий адаптер.</UpgradeBrainstemAdapter3.jobString>
 </LanguageData>

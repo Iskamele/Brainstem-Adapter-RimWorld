@@ -21,16 +21,18 @@
   <ThingDef ParentName="BodyPartBase">
     <defName>BrainstemAdapter</defName>
     <label>brainstem adapter</label>
-    <description>After the first EMP pulse a mechanoid rebuilds its circuits, and the second no longer takes hold. People cannot do that: a stunned brain loses touch with the body, and every new blow starts it all over.\n\nThe adapter is such a circuit, cut from a dead mechanoid and grafted onto the brainstem. The moment the signal breaks off, it takes over the body, and for a while lets no new failure through. Surgeons swear that patients hear no thoughts but their own. Hardly anyone has complained.\n\nIt can be self-installed, and never removed. Another adapter upgrades it, up to three in all: one circuit takes over the body, two agree between themselves, three no longer wait for the brain to fail.\n\nIt keeps the weakness of mechanoids too: EMP gives the bearer brain shock.</description>
+    <description>After the first EMP pulse a mechanoid rebuilds its circuits, and the second no longer takes hold. People cannot do that: a stunned brain loses touch with the body, and every new blow starts it all over.\n\nThe adapter is such a circuit, cut from a dead mechanoid and grafted onto the brainstem. The moment the signal breaks off, it takes over the body, and for a while lets no new failure through. Surgeons swear that patients hear no thoughts but their own. Hardly anyone has complained.\n\nIt takes a surgeon to install: nobody who tried it before a mirror has left notes. The circuit grows into the brainstem and can never be removed. Another adapter, in another surgery, upgrades it, up to three in all: one circuit takes over the body, two agree between themselves, three no longer wait for the brain to fail.\n\nIt keeps the weakness of mechanoids too: EMP gives the bearer brain shock.</description>
     <descriptionHyperlinks>
+      <RecipeDef>InstallBrainstemAdapter</RecipeDef>
       <HediffDef>BrainstemAdapter</HediffDef>
     </descriptionHyperlinks>
     <techLevel>Spacer</techLevel>
     <tradeability>Sellable</tradeability>
     <graphicData>
-      <texPath>Things/Item/Health/BrainstemAdapter</texPath>
+      <texPath>Things/Item/Health/HealthItem</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>0.85</drawSize>
+      <drawSize>0.80</drawSize>
+      <color>(155,165,148)</color> <!-- the box of archotech parts -->
     </graphicData>
     <thingCategories>
       <li>BodyPartsBionic</li>
@@ -39,19 +41,6 @@
       <MarketValue>1100</MarketValue>
       <Mass>0.3</Mass>
     </statBases>
-    <comps>
-      <li Class="CompProperties_Usable">
-        <compClass>CompUsableImplant</compClass>
-        <useJob>UseItem</useJob>
-        <useLabel>Install brainstem adapter</useLabel>
-      </li>
-      <li Class="CompProperties_UseEffectInstallImplant">
-        <hediffDef>BrainstemAdapter</hediffDef>
-        <bodyPart>Brain</bodyPart>
-        <canUpgrade>true</canUpgrade>
-      </li>
-      <li Class="CompProperties_UseEffectDestroySelf" />
-    </comps>
   </ThingDef>
 
   <HediffDef ParentName="ImplantHediffBase">
@@ -59,7 +48,7 @@
     <label>brainstem adapter</label>
     <labelNoun>a brainstem adapter</labelNoun>
     <description>A mechanoid circuit on the brainstem. When a blow cuts the brain off from the body, it takes over, and for a while lets no new stun through. EMP gives the bearer brain shock.</description>
-    <hediffClass>Hediff_Level</hediffClass>
+    <hediffClass>BrainstemAdapter.Hediff_Adapter</hediffClass>
     <descriptionHyperlinks>
       <ThingDef>BrainstemAdapter</ThingDef>
     </descriptionHyperlinks>
@@ -134,6 +123,72 @@
     <recipeUsers>
       <li>FabricationBench</li>
     </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef Name="BrainstemAdapterSurgery" ParentName="SurgeryInstallImplantBase" Abstract="True">
+    <descriptionHyperlinks>
+      <ThingDef>BrainstemAdapter</ThingDef>
+      <HediffDef>BrainstemAdapter</HediffDef>
+    </descriptionHyperlinks>
+    <skillRequirements>
+      <Medicine>8</Medicine>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BrainstemAdapter</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BrainstemAdapter</li></thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BrainstemAdapterSurgery">
+    <defName>InstallBrainstemAdapter</defName>
+    <label>install brainstem adapter</label>
+    <description>Install a brainstem adapter. It can never be removed.</description>
+    <jobString>Installing brainstem adapter.</jobString>
+    <addsHediff>BrainstemAdapter</addsHediff>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BrainstemAdapterSurgery">
+    <defName>UpgradeBrainstemAdapter2</defName>
+    <label>upgrade brainstem adapter to level 2</label>
+    <description>Join one more adapter to the installed one: stuns end sooner, and the immunity after them lasts longer.</description>
+    <jobString>Upgrading brainstem adapter.</jobString>
+    <workerClass>BrainstemAdapter.Recipe_UpgradeAdapter</workerClass>
+    <changesHediffLevel>BrainstemAdapter</changesHediffLevel>
+    <hediffLevelOffset>1</hediffLevelOffset>
+    <skillRequirements>
+      <Medicine>12</Medicine>
+    </skillRequirements>
+    <modExtensions>
+      <li Class="BrainstemAdapter.UpgradeFrom">
+        <level>1</level>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BrainstemAdapterSurgery">
+    <defName>UpgradeBrainstemAdapter3</defName>
+    <label>upgrade brainstem adapter to level 3</label>
+    <description>Join one more adapter to the installed one: stuns end sooner, and the immunity after them lasts longer.</description>
+    <jobString>Upgrading brainstem adapter.</jobString>
+    <workerClass>BrainstemAdapter.Recipe_UpgradeAdapter</workerClass>
+    <changesHediffLevel>BrainstemAdapter</changesHediffLevel>
+    <hediffLevelOffset>1</hediffLevelOffset>
+    <skillRequirements>
+      <Medicine>16</Medicine>
+    </skillRequirements>
+    <modExtensions>
+      <li Class="BrainstemAdapter.UpgradeFrom">
+        <level>2</level>
+      </li>
+    </modExtensions>
   </RecipeDef>
 
 </Defs>

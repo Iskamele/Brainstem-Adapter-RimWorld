@@ -1,8 +1,8 @@
 #!/bin/zsh
-# macOS. Checks the mod in the game on a test map and restores the mod list. Refuses to start while the game is running.
+# macOS. Checks the mod in the game on a test map and restores the mod list and the language. Refuses to start while the game is running.
 #   zsh tools/verify.sh          the four steps below, about 40 s each
 #   zsh tools/verify.sh full     the player's own mod list plus this mod
-#   zsh tools/verify.sh <step>   one of: core (the game alone), dlc, reload (the colony saved by dlc), removed (the same without the mod)
+#   zsh tools/verify.sh <step>   one of: core (the game alone, in English), dlc (in Ukrainian), reload (the colony saved by dlc), removed (the same without the mod)
 cd "${0:A:h}/.."
 C="$HOME/Library/Application Support/RimWorld/Config/ModsConfig.xml"
 L="$HOME/Library/Application Support/Ludeon Studios/RimWorld by Ludeon Studios/Logs/Player.log"
@@ -11,8 +11,9 @@ SAVE="$HOME/Library/Application Support/RimWorld/Saves/BrainstemAdapterTest.rws"
 running() { pgrep -f "RimWorld.app/Contents/MacOS/RimWorld" >/dev/null }
 running && { echo "GAME RUNNING, not touching it"; exit 1; }
 build() { (cd src/$1 && dotnet build -c Release "${@:2}" 2>&1 | grep -E " error |Build succeeded" | sort -u) }
-B=$(mktemp); cp -p "$C" "$B"
-restore() { cp -p "$B" "$C" && echo "mod list restored"; [ -L "$G/LoadTest" ] && unlink "$G/LoadTest"; build BrainstemAdapter }
+P="$HOME/Library/Application Support/RimWorld/Config/Prefs.xml"
+B=$(mktemp); cp -p "$C" "$B"; Q=$(mktemp); cp -p "$P" "$Q"
+restore() { cp -p "$B" "$C" && cp -p "$Q" "$P" && echo "mod list and language restored"; [ -L "$G/LoadTest" ] && unlink "$G/LoadTest"; build BrainstemAdapter }
 trap restore EXIT
 
 step() {
@@ -36,6 +37,8 @@ if step in ('reload', 'removed'):
     ids.append('iskamele.loadtest')
 open(path, 'w', encoding='utf-8').write(s[:m.start(1)] + '\n' + ''.join('    <li>%s</li>\n' % i for i in ids) + '  ' + s[m.end(1):])
 PY
+  case $1 in core) W="English";; full) W="";; *) W="Ukrainian (Українська)";; esac
+  [ -n "$W" ] && sed -i "" "s#<langFolderName>.*</langFolderName>#<langFolderName>$W</langFolderName>#" "$P"
   M=$(head -2 "$L" | tail -1); open "steam://rungameid/294100"
   for i in $(seq 1 $([ "$1" = full ] && echo 420 || echo 120)); do
     sleep 1; [ "$(head -2 "$L" | tail -1)" != "$M" ] && grep -q "\[Adapter\] DONE" "$L" && break
@@ -47,4 +50,4 @@ PY
 }
 
 if [ -n "$1" ]; then step "$1"; else for s in core dlc reload removed; do step $s; done; fi
-[ "$1" != dlc ] && [ -f "$SAVE" ] && rm "$SAVE"
+[ "$1" != dlc ] && [ "$1" != reload ] && [ -f "$SAVE" ] && rm "$SAVE"

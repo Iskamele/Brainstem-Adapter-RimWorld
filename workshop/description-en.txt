@@ -21,7 +21,7 @@ Mechanoids adapt to EMP after the first pulse. People never adapt to being stunn
 [list]
 [*]Research "brainstem adapter", after bionic replacements.
 [*]Make it at the fabrication bench: 1 dead mechanoid, 20 plasteel, 2 advanced components, Crafting 8.
-[*]A colonist installs it without a surgeon. Another adapter raises the level, up to three. It cannot be removed.
+[*]Installed by surgery. One more adapter and one more surgery raise the level, up to three. The surgeon needs Medicine 8 for level 1, 12 for level 2 and 16 for level 3. Each surgery can fail, and this is the brain: a bad failure kills. The implant cannot be removed.
 [*]Traders do not sell it, and raiders do not come with it.
 [/list]
 

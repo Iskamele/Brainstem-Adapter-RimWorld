@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <BrainstemAdapter_Level>level {0}</BrainstemAdapter_Level>
   <BrainstemAdapter_Effect>Stuns last up to {0} s, then none lands for {1} s.</BrainstemAdapter_Effect>
   <BrainstemAdapter_Guarding>The circuit holds for {0} s more.</BrainstemAdapter_Guarding>
 </LanguageData>

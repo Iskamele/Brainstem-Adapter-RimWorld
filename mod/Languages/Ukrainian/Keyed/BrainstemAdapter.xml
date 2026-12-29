@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <BrainstemAdapter_Level>рівень {0}</BrainstemAdapter_Level>
   <BrainstemAdapter_Effect>Оглушення триває щонайбільше {0} с, після нього {1} с жодне нове не діє.</BrainstemAdapter_Effect>
   <BrainstemAdapter_Guarding>Контур триматиме ще {0} с.</BrainstemAdapter_Guarding>
 </LanguageData>

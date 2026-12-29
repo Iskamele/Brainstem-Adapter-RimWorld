@@ -37,7 +37,7 @@ namespace BrainstemAdapter
 
         public override void GameComponentUpdate()
         {
-            if (done || Find.CurrentMap == null || Find.CurrentMap.mapPawns.FreeColonistsSpawned.Count < 2) return;
+            if (done || Find.CurrentMap == null || Find.CurrentMap.mapPawns.FreeColonistsSpawned.Count < 3) return;
             done = true;
             try { Run(); }
             catch (System.Exception e) { bad++; Log.Message("[Adapter] BAD exception: " + e); }
@@ -45,6 +45,16 @@ namespace BrainstemAdapter
         }
 
         private static void Skip(int ticks) => Find.TickManager.DebugSetTicksGame(Find.TickManager.TicksGame + ticks);
+
+        private static readonly RecipeDef[] surgeries = new[] { "InstallBrainstemAdapter", "UpgradeBrainstemAdapter2", "UpgradeBrainstemAdapter3" }.Select(n => DefDatabase<RecipeDef>.GetNamed(n)).ToArray();
+
+        /// <summary>Which of the surgeries the health tab would list for this pawn.</summary>
+        private static string Offered(Pawn pawn) => string.Join(",", pawn.def.AllRecipes
+            .Where(r => surgeries.Contains(r) && r.Worker.AvailableOnNow(pawn) && r.Worker.GetPartsToApplyOn(pawn, r).Any()).Select(r => r.defName));
+
+        private static void Operate(RecipeDef surgery, Pawn pawn, Pawn doctor) => surgery.Worker.ApplyOnPawn(pawn,
+            surgery.Worker.GetPartsToApplyOn(pawn, surgery).First(), doctor,
+            new List<Thing> { ThingMaker.MakeThing(DefDatabase<ThingDef>.GetNamed("BrainstemAdapter")) }, new Bill_Medical(surgery, null));
 
         private void Run()
         {
@@ -64,13 +74,12 @@ namespace BrainstemAdapter
             var cycles = new[] { (180, 300), (120, 600), (60, 900) };
             for (int level = 1; level <= 3; level++)
             {
-                var thing = (ThingWithComps)ThingMaker.MakeThing(item);
-                var effects = thing.AllComps.OfType<CompUseEffect>().OrderByDescending(c => c.OrderPriority).ToList();
-                Check($"level {level}: may be installed", effects.All(c => c.CanBeUsedBy(pawn).Accepted), true);
-                foreach (var effect in effects) effect.DoEffect(pawn);
-                Check($"level {level}: item is used up", thing.Destroyed, true);
+                var surgery = surgeries[level - 1];
+                Check($"level {level}: surgeries offered", Offered(pawn), surgery.defName);
+                Operate(surgery, pawn, null);
                 var got = (Hediff_Level)pawn.health.hediffSet.GetFirstHediffOfDef(hediff);
                 Check($"level {level}: level", got?.level, level);
+                Check($"level {level}: label", got.Label.EndsWith($" {level})") && !got.Label.Contains("BrainstemAdapter_"), true);
 
                 var (max, immunity) = cycles[level - 1];
                 var stunner = pawn.stances.stunner;
@@ -93,8 +102,19 @@ namespace BrainstemAdapter
                 Check($"level {level}: next blow does not stun", stunner.StunTicksLeft, 0);
                 if (level == 3) Check("time of immunity is saved", Scribe.saver.DebugOutputFor(got).Contains("guardedUntil"), true);
             }
-            var fourth = ((ThingWithComps)ThingMaker.MakeThing(item)).AllComps.OfType<CompUseEffect>();
-            Check("a fourth is refused", fourth.All(c => c.CanBeUsedBy(pawn).Accepted), false);
+            Check("after the third none is offered", Offered(pawn), "");
+
+            var doctor = pawns.FirstOrDefault(p => !p.skills.GetSkill(SkillDefOf.Medicine).TotallyDisabled) ?? pawn;
+            var patient = pawns[2];
+            Operate(surgeries[0], patient, null);
+            surgeries[1].surgerySuccessChanceFactor = 0;
+            Operate(surgeries[1], patient, doctor);
+            surgeries[1].surgerySuccessChanceFactor = 1;
+            var left = (Hediff_Level)patient.health.hediffSet.GetFirstHediffOfDef(hediff); // a bad failure destroys the brain, and the implant with it
+            Check("a failed upgrade raises nothing", left == null || left.level == 1, true);
+            Log.Message($"[Adapter] text: after the failure dead={patient.Dead} level={left?.level}");
+            Check("Medicine of the surgeon", string.Join(",", surgeries.Select(r => r.skillRequirements.Single().minLevel)), "8,12,16");
+            foreach (var r in surgeries) Log.Message($"[Adapter] text: {r.LabelCap} / {r.description}");
 
             Check("no brain shock before EMP", pawn.health.hediffSet.HasHediff(HediffDef.Named("BrainShock")), false);
             pawn.TakeDamage(new DamageInfo(DamageDefOf.EMP, 50));
