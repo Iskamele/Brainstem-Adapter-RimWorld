@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter.label>adaptador de tronco encefálico</BrainstemAdapter.label>
+  <BrainstemAdapter.labelNoun>um adaptador de tronco encefálico</BrainstemAdapter.labelNoun>
+  <BrainstemAdapter.description>Um circuito de mecanoide no tronco encefálico. Quando um golpe separa o cérebro do corpo, ele assume o controle e, por algum tempo, não deixa passar nenhum novo atordoamento. O PEM causa choque cerebral no portador.</BrainstemAdapter.description>
+</LanguageData>

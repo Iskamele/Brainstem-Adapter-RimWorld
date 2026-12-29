@@ -32,5 +32,6 @@
 [*]可以加入現有存檔。移除模組後存檔仍能讀取，植入體會消失，並出現一次紅字錯誤；請先備份。
 [*]已在 200 多個模組的清單中與 Combat Extended 一起測試。
 [*]只防暈眩，不防麻痺或其他模組的效果。
-[*]遊戲內文字目前只有英文和烏克蘭文。MIT 授權，[url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]GitHub 原始碼[/url]。
+[*]遊戲內支援 12 種語言，包括繁體中文。譯文尚未經母語者校對，歡迎指正。
+[*]MIT 授權，[url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]GitHub 原始碼[/url]。
 [/list]

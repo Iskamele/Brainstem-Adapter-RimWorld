@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Level>poziom {0}</BrainstemAdapter_Level>
+  <BrainstemAdapter_Effect>Ogłuszenie trwa najwyżej {0} s, a potem przez {1} s żadne nowe nie działa.</BrainstemAdapter_Effect>
+  <BrainstemAdapter_Guarding>Obwód wytrzyma jeszcze {0} s.</BrainstemAdapter_Guarding>
+</LanguageData>

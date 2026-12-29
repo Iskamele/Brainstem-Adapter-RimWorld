@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_BrainstemAdapter.label>Hirnstammadapter herstellen</Make_BrainstemAdapter.label>
+  <Make_BrainstemAdapter.description>Schneide den adaptiven Schaltkreis aus einem toten Mechanoiden und fertige daraus einen Hirnstammadapter.</Make_BrainstemAdapter.description>
+  <Make_BrainstemAdapter.jobString>Stellt Hirnstammadapter her.</Make_BrainstemAdapter.jobString>
+  <InstallBrainstemAdapter.label>Hirnstammadapter implantieren</InstallBrainstemAdapter.label>
+  <InstallBrainstemAdapter.description>Implantiere einen Hirnstammadapter. Er kann nie wieder entfernt werden.</InstallBrainstemAdapter.description>
+  <InstallBrainstemAdapter.jobString>Implantiert Hirnstammadapter.</InstallBrainstemAdapter.jobString>
+  <UpgradeBrainstemAdapter2.label>Hirnstammadapter auf Stufe 2 verbessern</UpgradeBrainstemAdapter2.label>
+  <UpgradeBrainstemAdapter2.description>Verbinde einen weiteren Adapter mit dem implantierten: Betäubungen enden früher, und die Immunität danach hält länger an.</UpgradeBrainstemAdapter2.description>
+  <UpgradeBrainstemAdapter2.jobString>Verbessert Hirnstammadapter.</UpgradeBrainstemAdapter2.jobString>
+  <UpgradeBrainstemAdapter3.label>Hirnstammadapter auf Stufe 3 verbessern</UpgradeBrainstemAdapter3.label>
+  <UpgradeBrainstemAdapter3.description>Verbinde einen weiteren Adapter mit dem implantierten: Betäubungen enden früher, und die Immunität danach hält länger an.</UpgradeBrainstemAdapter3.description>
+  <UpgradeBrainstemAdapter3.jobString>Verbessert Hirnstammadapter.</UpgradeBrainstemAdapter3.jobString>
+</LanguageData>

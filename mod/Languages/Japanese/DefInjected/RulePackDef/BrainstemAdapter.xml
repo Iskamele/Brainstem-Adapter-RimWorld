@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Withstood.rulePack.rulesStrings>
+    <li>r_logentry(priority=10)->[RECIPIENT_definite]は爆発のスタンに耐えた.</li>
+    <li>r_logentry(priority=10)->爆発は[RECIPIENT_definite]をスタンさせられなかった.</li>
+  </BrainstemAdapter_Withstood.rulePack.rulesStrings>
+</LanguageData>

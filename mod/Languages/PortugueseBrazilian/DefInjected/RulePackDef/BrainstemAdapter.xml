@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Withstood.rulePack.rulesStrings>
+    <li>r_logentry(priority=10)->[RECIPIENT_label] resistiu ao atordoamento.</li>
+    <li>r_logentry(priority=10)->A explosão não conseguiu atordoar [RECIPIENT_label].</li>
+  </BrainstemAdapter_Withstood.rulePack.rulesStrings>
+</LanguageData>

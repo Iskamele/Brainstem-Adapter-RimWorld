@@ -32,5 +32,6 @@ No settings, on purpose: it is one fixed trade-off, not a slider. I may change t
 [*]Safe to add to a running game. After removal the save loads without the implants, with red errors once; keep a backup.
 [*]Tested with Combat Extended, in a list of 200+ mods.
 [*]Stops stuns only, not paralysis or other effects of mods.
-[*]English and Ukrainian. MIT licence, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]source on GitHub[/url].
+[*]English, Ukrainian and ten more languages. The ten are not checked by native speakers yet: corrections are welcome.
+[*]MIT licence, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]source on GitHub[/url].
 [/list]

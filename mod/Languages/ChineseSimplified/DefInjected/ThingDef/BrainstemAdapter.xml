@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter.label>脑干适配器</BrainstemAdapter.label>
+  <BrainstemAdapter.description>挨过第一次EMP之后，机械族会重建自己的回路，第二次就不再起作用。人类做不到这一点：被击晕的大脑会与身体失去联系，每一次新的打击都让一切重来。\n\n适配器就是这样一段回路，从死去的机械族身上切下，移植到脑干上。信号一中断，它就接管身体，并在一段时间内不让新的故障通过。外科医生发誓说，患者除了自己的想法之外什么也听不到。几乎没有人投诉过。\n\n它必须由外科医生安装：那些对着镜子自己动手的人，没有一个留下笔记。回路会长进脑干，再也无法取出。再用一个适配器、再动一次手术就能升级，总共最多三个：一个回路接管身体，两个彼此商量，三个则不再等大脑失灵。\n\n它也保留了机械族的弱点：EMP会使植入者大脑休克。</BrainstemAdapter.description>
+</LanguageData>

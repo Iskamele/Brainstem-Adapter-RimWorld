@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Level>Stufe {0}</BrainstemAdapter_Level>
+  <BrainstemAdapter_Effect>Eine Betäubung dauert höchstens {0} s, danach wirkt {1} s lang keine neue.</BrainstemAdapter_Effect>
+  <BrainstemAdapter_Guarding>Der Schaltkreis hält noch {0} s.</BrainstemAdapter_Guarding>
+</LanguageData>

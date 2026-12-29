@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_BrainstemAdapter.label>Zrób adapter pnia mózgu</Make_BrainstemAdapter.label>
+  <Make_BrainstemAdapter.description>Wytnij obwód adaptacyjny z martwego mechanoida i zrób z niego adapter pnia mózgu.</Make_BrainstemAdapter.description>
+  <Make_BrainstemAdapter.jobString>Robi adapter pnia mózgu.</Make_BrainstemAdapter.jobString>
+  <InstallBrainstemAdapter.label>zainstaluj adapter pnia mózgu</InstallBrainstemAdapter.label>
+  <InstallBrainstemAdapter.description>Zainstaluj adapter pnia mózgu. Nigdy nie będzie można go usunąć.</InstallBrainstemAdapter.description>
+  <InstallBrainstemAdapter.jobString>Instaluje adapter pnia mózgu.</InstallBrainstemAdapter.jobString>
+  <UpgradeBrainstemAdapter2.label>ulepsz adapter pnia mózgu do poziomu 2</UpgradeBrainstemAdapter2.label>
+  <UpgradeBrainstemAdapter2.description>Połącz z zainstalowanym adapterem jeszcze jeden: ogłuszenie mija szybciej, a ochrona po nim trwa dłużej.</UpgradeBrainstemAdapter2.description>
+  <UpgradeBrainstemAdapter2.jobString>Ulepsza adapter pnia mózgu.</UpgradeBrainstemAdapter2.jobString>
+  <UpgradeBrainstemAdapter3.label>ulepsz adapter pnia mózgu do poziomu 3</UpgradeBrainstemAdapter3.label>
+  <UpgradeBrainstemAdapter3.description>Połącz z zainstalowanym adapterem jeszcze jeden: ogłuszenie mija szybciej, a ochrona po nim trwa dłużej.</UpgradeBrainstemAdapter3.description>
+  <UpgradeBrainstemAdapter3.jobString>Ulepsza adapter pnia mózgu.</UpgradeBrainstemAdapter3.jobString>
+</LanguageData>

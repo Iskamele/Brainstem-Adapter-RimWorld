@@ -32,5 +32,6 @@ Não há configurações, de propósito: é uma troca fixa, não um controle des
 [*]Pode ser adicionado a um jogo em andamento. Sem o mod, o save carrega sem os implantes e mostra erros vermelhos uma única vez; faça um backup.
 [*]Testado com Combat Extended, em uma lista com mais de 200 mods.
 [*]Protege apenas contra atordoamento, não contra paralisia nem outros efeitos de mods.
-[*]Por enquanto, os textos no jogo estão só em inglês e ucraniano. Licença MIT, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]código no GitHub[/url].
+[*]No jogo, 12 idiomas, incluindo português do Brasil. A tradução ainda não foi revisada por um falante nativo: correções são bem-vindas.
+[*]Licença MIT, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]código no GitHub[/url].
 [/list]

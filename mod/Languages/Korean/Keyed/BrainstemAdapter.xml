@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Level>레벨 {0}</BrainstemAdapter_Level>
+  <BrainstemAdapter_Effect>기절은 최대 {0}초 지속되고, 이후 {1}초 동안 기절하지 않습니다.</BrainstemAdapter_Effect>
+  <BrainstemAdapter_Guarding>회로가 {0}초 더 버팁니다.</BrainstemAdapter_Guarding>
+</LanguageData>

@@ -4,7 +4,7 @@
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865492777)
 
-A RimWorld 1.7 mod: an implant that ends stuns early and gives a time of immunity after them. English and Ukrainian.
+A RimWorld 1.7 mod: an implant that ends stuns early and gives a time of immunity after them. English, Ukrainian and ten more languages: Simplified and Traditional Chinese, Japanese, Korean, German, French, Spanish, Brazilian Portuguese, Polish and Turkish. The ten have not been checked by native speakers; corrections are welcome.
 
 | Level | A stun lasts up to | Immunity after it | Surgeon's Medicine |
 |---|---|---|---|

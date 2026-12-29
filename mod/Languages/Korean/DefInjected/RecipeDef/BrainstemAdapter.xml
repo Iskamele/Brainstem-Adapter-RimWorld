@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_BrainstemAdapter.label>뇌간 어댑터 제작</Make_BrainstemAdapter.label>
+  <Make_BrainstemAdapter.description>죽은 메카노이드에서 적응 회로를 잘라 내어 뇌간 어댑터를 만듭니다.</Make_BrainstemAdapter.description>
+  <Make_BrainstemAdapter.jobString>뇌간 어댑터 제작 중</Make_BrainstemAdapter.jobString>
+  <InstallBrainstemAdapter.label>뇌간 어댑터 설치</InstallBrainstemAdapter.label>
+  <InstallBrainstemAdapter.description>뇌간 어댑터를 설치합니다. 다시는 제거할 수 없습니다.</InstallBrainstemAdapter.description>
+  <InstallBrainstemAdapter.jobString>뇌간 어댑터 설치 중</InstallBrainstemAdapter.jobString>
+  <UpgradeBrainstemAdapter2.label>뇌간 어댑터를 레벨 2로 강화</UpgradeBrainstemAdapter2.label>
+  <UpgradeBrainstemAdapter2.description>설치된 어댑터에 하나를 더 연결합니다. 기절이 더 빨리 끝나고 이후의 면역이 더 오래갑니다.</UpgradeBrainstemAdapter2.description>
+  <UpgradeBrainstemAdapter2.jobString>뇌간 어댑터 강화 중</UpgradeBrainstemAdapter2.jobString>
+  <UpgradeBrainstemAdapter3.label>뇌간 어댑터를 레벨 3로 강화</UpgradeBrainstemAdapter3.label>
+  <UpgradeBrainstemAdapter3.description>설치된 어댑터에 하나를 더 연결합니다. 기절이 더 빨리 끝나고 이후의 면역이 더 오래갑니다.</UpgradeBrainstemAdapter3.description>
+  <UpgradeBrainstemAdapter3.jobString>뇌간 어댑터 강화 중</UpgradeBrainstemAdapter3.jobString>
+</LanguageData>

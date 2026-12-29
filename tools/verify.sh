@@ -2,7 +2,7 @@
 # macOS. Checks the mod in the game on a test map and restores the mod list and the language. Refuses to start while the game is running.
 #   zsh tools/verify.sh          the four steps below, about 40 s each
 #   zsh tools/verify.sh full     the player's own mod list plus this mod
-#   zsh tools/verify.sh <step>   one of: core (the game alone, in English), dlc (in Ukrainian), reload (the colony saved by dlc), removed (the same without the mod)
+#   zsh tools/verify.sh <step>   one of: core (the game alone, in English), chinese (the same in Simplified Chinese), dlc (in Ukrainian), reload (the colony saved by dlc), removed (the same without the mod)
 cd "${0:A:h}/.."
 C="$HOME/Library/Application Support/RimWorld/Config/ModsConfig.xml"
 L="$HOME/Library/Application Support/Ludeon Studios/RimWorld by Ludeon Studios/Logs/Player.log"
@@ -27,7 +27,7 @@ source, path, step = sys.argv[1:]
 s = open(source, encoding='utf-8').read()
 m = re.search(r'<activeMods>(.*?)</activeMods>', s, re.S)
 ids = [i for i in re.findall(r'<li>(.*?)</li>', m.group(1)) if i.lower() != 'iskamele.brainstemadapter']
-if step == 'core':
+if step in ('core', 'chinese'):
     ids = [i for i in ids if i.lower() in ('brrainz.harmony', 'ludeon.rimworld')]
 elif step != 'full':
     ids = [i for i in ids if i.lower() in ('brrainz.harmony', 'iskamele.ukrainify.rimworld') or i.lower().startswith('ludeon.')]
@@ -37,7 +37,7 @@ if step in ('reload', 'removed'):
     ids.append('iskamele.loadtest')
 open(path, 'w', encoding='utf-8').write(s[:m.start(1)] + '\n' + ''.join('    <li>%s</li>\n' % i for i in ids) + '  ' + s[m.end(1):])
 PY
-  case $1 in core) W="English";; full) W="";; *) W="Ukrainian (Українська)";; esac
+  case $1 in core) W="English";; chinese) W="ChineseSimplified (简体中文)";; full) W="";; *) W="Ukrainian (Українська)";; esac
   [ -n "$W" ] && sed -i "" "s#<langFolderName>.*</langFolderName>#<langFolderName>$W</langFolderName>#" "$P"
   M=$(head -2 "$L" | tail -1); open "steam://rungameid/294100"
   for i in $(seq 1 $([ "$1" = full ] && echo 420 || echo 120)); do

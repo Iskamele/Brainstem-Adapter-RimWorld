@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_BrainstemAdapter.label>制作脑干适配器</Make_BrainstemAdapter.label>
+  <Make_BrainstemAdapter.description>从死去的机械族身上切下自适应回路，制成脑干适配器。</Make_BrainstemAdapter.description>
+  <Make_BrainstemAdapter.jobString>正在制作脑干适配器。</Make_BrainstemAdapter.jobString>
+  <InstallBrainstemAdapter.label>安装脑干适配器</InstallBrainstemAdapter.label>
+  <InstallBrainstemAdapter.description>安装脑干适配器。安装后无法取出。</InstallBrainstemAdapter.description>
+  <InstallBrainstemAdapter.jobString>正在安装脑干适配器。</InstallBrainstemAdapter.jobString>
+  <UpgradeBrainstemAdapter2.label>将脑干适配器升级到2级</UpgradeBrainstemAdapter2.label>
+  <UpgradeBrainstemAdapter2.description>在已安装的适配器上再接入一个：击晕结束得更快，之后的免疫持续得更久。</UpgradeBrainstemAdapter2.description>
+  <UpgradeBrainstemAdapter2.jobString>正在升级脑干适配器。</UpgradeBrainstemAdapter2.jobString>
+  <UpgradeBrainstemAdapter3.label>将脑干适配器升级到3级</UpgradeBrainstemAdapter3.label>
+  <UpgradeBrainstemAdapter3.description>在已安装的适配器上再接入一个：击晕结束得更快，之后的免疫持续得更久。</UpgradeBrainstemAdapter3.description>
+  <UpgradeBrainstemAdapter3.jobString>正在升级脑干适配器。</UpgradeBrainstemAdapter3.jobString>
+</LanguageData>

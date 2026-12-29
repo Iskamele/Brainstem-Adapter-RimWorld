@@ -32,5 +32,6 @@ Celowo nie ma ustawień: to jeden stały kompromis, a nie suwak. W aktualizacjac
 [*]Można dodać do trwającej gry. Po usunięciu moda zapis wczyta się bez implantów i raz pokaże czerwone błędy; zrób kopię zapasową.
 [*]Przetestowano z Combat Extended, na liście ponad 200 modów.
 [*]Chroni tylko przed ogłuszeniem, nie przed paraliżem ani innymi efektami modów.
-[*]Teksty w grze są na razie tylko po angielsku i ukraińsku. Licencja MIT, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]kod na GitHubie[/url].
+[*]W grze 12 języków, w tym polski. Tłumaczenia nie sprawdził jeszcze rodzimy użytkownik języka: poprawki mile widziane.
+[*]Licencja MIT, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]kod na GitHubie[/url].
 [/list]

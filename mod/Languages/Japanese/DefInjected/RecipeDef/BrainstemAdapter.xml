@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_BrainstemAdapter.label>脳幹アダプターを作る</Make_BrainstemAdapter.label>
+  <Make_BrainstemAdapter.description>メカノイドの残骸から順応回路を切り出し,脳幹アダプターを作ります.</Make_BrainstemAdapter.description>
+  <Make_BrainstemAdapter.jobString>脳幹アダプターを製作中</Make_BrainstemAdapter.jobString>
+  <InstallBrainstemAdapter.label>脳幹アダプターを移植する</InstallBrainstemAdapter.label>
+  <InstallBrainstemAdapter.description>脳幹アダプターを移植します.二度と取り外せません.</InstallBrainstemAdapter.description>
+  <InstallBrainstemAdapter.jobString>脳幹アダプターを移植中</InstallBrainstemAdapter.jobString>
+  <UpgradeBrainstemAdapter2.label>脳幹アダプターをレベル2に強化する</UpgradeBrainstemAdapter2.label>
+  <UpgradeBrainstemAdapter2.description>移植済みのアダプターにもう1つを接続します.スタンが早く終わり,その後の無効時間が長くなります.</UpgradeBrainstemAdapter2.description>
+  <UpgradeBrainstemAdapter2.jobString>脳幹アダプターを強化中</UpgradeBrainstemAdapter2.jobString>
+  <UpgradeBrainstemAdapter3.label>脳幹アダプターをレベル3に強化する</UpgradeBrainstemAdapter3.label>
+  <UpgradeBrainstemAdapter3.description>移植済みのアダプターにもう1つを接続します.スタンが早く終わり,その後の無効時間が長くなります.</UpgradeBrainstemAdapter3.description>
+  <UpgradeBrainstemAdapter3.jobString>脳幹アダプターを強化中</UpgradeBrainstemAdapter3.jobString>
+</LanguageData>

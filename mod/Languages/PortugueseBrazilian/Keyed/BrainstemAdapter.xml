@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Level>nível {0}</BrainstemAdapter_Level>
+  <BrainstemAdapter_Effect>O atordoamento dura no máximo {0} s; depois, nenhum outro faz efeito por {1} s.</BrainstemAdapter_Effect>
+  <BrainstemAdapter_Guarding>O circuito aguenta mais {0} s.</BrainstemAdapter_Guarding>
+</LanguageData>

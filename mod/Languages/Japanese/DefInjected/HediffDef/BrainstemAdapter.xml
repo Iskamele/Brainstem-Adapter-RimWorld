@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter.label>脳幹アダプター</BrainstemAdapter.label>
+  <BrainstemAdapter.labelNoun>脳幹アダプター</BrainstemAdapter.labelNoun>
+  <BrainstemAdapter.description>脳幹に移植されたメカノイドの回路です.打撃で脳と体のつながりが断たれると制御を引き継ぎ,しばらくの間は新たなスタンを通しません.EMPを受けると脳波ショックを起こします.</BrainstemAdapter.description>
+</LanguageData>

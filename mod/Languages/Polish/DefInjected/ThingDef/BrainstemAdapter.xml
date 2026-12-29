@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter.label>adapter pnia mózgu</BrainstemAdapter.label>
+  <BrainstemAdapter.description>Po pierwszym impulsie EMP mechanoid przebudowuje swoje obwody i drugi już na niego nie działa. Ludzie tego nie potrafią: ogłuszony mózg traci kontakt z ciałem, a każdy nowy cios zaczyna wszystko od początku.\n\nAdapter to właśnie taki obwód, wycięty z martwego mechanoida i wszczepiony w pień mózgu. Gdy tylko sygnał się urywa, przejmuje kontrolę nad ciałem i przez pewien czas nie przepuszcza nowych zakłóceń. Chirurdzy przysięgają, że pacjenci nie słyszą żadnych myśli poza własnymi. Prawie nikt się nie skarżył.\n\nZainstalować może go tylko chirurg: ci, którzy próbowali sami przed lustrem, nie zostawili notatek. Obwód wrasta w pień mózgu i nigdy nie można go usunąć. Kolejny adapter i kolejna operacja ulepszają go, w sumie do trzech: jeden obwód przejmuje ciało, dwa uzgadniają to między sobą, trzy nie czekają już, aż mózg zawiedzie.\n\nZostaje też słabość mechanoidów: EMP wywołuje u nosiciela szok mózgu.</BrainstemAdapter.description>
+</LanguageData>

@@ -1,11 +1,49 @@
-en	Stun Resistance Implant: Brainstem Adapter
-zh-CN	抗击晕植入体 | Stun Resistance Implant: Brainstem Adapter
-zh-TW	抗暈眩植入體 | Stun Resistance Implant: Brainstem Adapter
-ja	スタン耐性インプラント | Stun Resistance Implant: Brainstem Adapter
-ko	기절 저항 임플란트 | Stun Resistance Implant: Brainstem Adapter
-de	Implantat gegen Betäubung | Stun Resistance Implant: Brainstem Adapter
-fr	Implant anti-étourdissement | Stun Resistance Implant: Brainstem Adapter
-es	Implante contra el aturdimiento | Stun Resistance Implant: Brainstem Adapter
-pt-BR	Implante contra atordoamento | Stun Resistance Implant: Brainstem Adapter
-pl	Implant przeciw ogłuszeniu | Stun Resistance Implant: Brainstem Adapter
-tr	Sersemleme Direnci İmplantı | Stun Resistance Implant: Brainstem Adapter
+Мова у списку Steam, назва для неї та файл з описом.
+
+англійська
+Назва: Stun Resistance Implant: Brainstem Adapter
+Опис:  description-en.txt
+
+українська
+Назва: Імплант проти оглушення | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-uk.txt
+
+китайська (спрощена)
+Назва: 抗击晕植入体 | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-zh-CN.txt
+
+китайська (традиційна)
+Назва: 抗暈眩植入體 | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-zh-TW.txt
+
+японська
+Назва: スタン耐性インプラント | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-ja.txt
+
+корейська
+Назва: 기절 저항 임플란트 | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-ko.txt
+
+німецька
+Назва: Implantat gegen Betäubung | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-de.txt
+
+французька
+Назва: Implant anti-étourdissement | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-fr.txt
+
+іспанська (Іспанія) та іспанська (Латинська Америка)
+Назва: Implante contra el aturdimiento | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-es.txt
+
+португальська (Бразилія)
+Назва: Implante contra atordoamento | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-pt-BR.txt
+
+польська
+Назва: Implant przeciw ogłuszeniu | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-pl.txt
+
+турецька
+Назва: Sersemleme Direnci İmplantı | Stun Resistance Implant: Brainstem Adapter
+Опис:  description-tr.txt

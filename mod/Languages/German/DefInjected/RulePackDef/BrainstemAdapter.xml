@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Withstood.rulePack.rulesStrings>
+    <li>r_logentry(priority=10)->[RECIPIENT_nameDefNom] hat der Betäubung widerstanden.</li>
+    <li>r_logentry(priority=10)->[RECIPIENT_nameDefNom] ließ sich von der Explosion nicht betäuben.</li>
+  </BrainstemAdapter_Withstood.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Withstood.rulePack.rulesStrings>
+    <li>r_logentry(priority=10)->[RECIPIENT_definite](은)는 폭발에도 기절하지 않음.</li>
+    <li>r_logentry(priority=10)->[RECIPIENT_definite](은)는 폭발의 충격을 버텨 냄.</li>
+  </BrainstemAdapter_Withstood.rulePack.rulesStrings>
+</LanguageData>

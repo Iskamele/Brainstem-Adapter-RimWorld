@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Withstood.rulePack.rulesStrings>
+    <li>r_logentry(priority=10)->[RECIPIENT_definite] sersemlemeye direndi.</li>
+    <li>r_logentry(priority=10)->[RECIPIENT_definite] patlamadan sersemlemeden çıktı.</li>
+  </BrainstemAdapter_Withstood.rulePack.rulesStrings>
+</LanguageData>

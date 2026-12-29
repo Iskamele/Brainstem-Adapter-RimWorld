@@ -32,5 +32,6 @@ Es gibt absichtlich keine Einstellungen: Das ist ein fester Kompromiss, kein Sch
 [*]Kann in ein laufendes Spiel eingefügt werden. Nach dem Entfernen lädt der Spielstand ohne die Implantate und zeigt einmal rote Fehler; lege eine Sicherung an.
 [*]Getestet mit Combat Extended in einer Liste mit über 200 Mods.
 [*]Schützt nur vor Betäubung, nicht vor Lähmung oder anderen Effekten von Mods.
-[*]Texte im Spiel bisher nur auf Englisch und Ukrainisch. MIT-Lizenz, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]Quellcode auf GitHub[/url].
+[*]Im Spiel in 12 Sprachen, auch auf Deutsch. Die Übersetzung wurde noch nicht von Muttersprachlern geprüft: Korrekturen sind willkommen.
+[*]MIT-Lizenz, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]Quellcode auf GitHub[/url].
 [/list]

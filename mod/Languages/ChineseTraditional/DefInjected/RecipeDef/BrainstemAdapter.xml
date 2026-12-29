@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_BrainstemAdapter.label>製作腦幹適配器</Make_BrainstemAdapter.label>
+  <Make_BrainstemAdapter.description>從死去的機械族身上切下自適應迴路，製成腦幹適配器。</Make_BrainstemAdapter.description>
+  <Make_BrainstemAdapter.jobString>製作腦幹適配器</Make_BrainstemAdapter.jobString>
+  <InstallBrainstemAdapter.label>安裝腦幹適配器</InstallBrainstemAdapter.label>
+  <InstallBrainstemAdapter.description>安裝腦幹適配器。安裝後無法取出。</InstallBrainstemAdapter.description>
+  <InstallBrainstemAdapter.jobString>安裝腦幹適配器</InstallBrainstemAdapter.jobString>
+  <UpgradeBrainstemAdapter2.label>將腦幹適配器升級到 2 級</UpgradeBrainstemAdapter2.label>
+  <UpgradeBrainstemAdapter2.description>在已安裝的適配器上再接入一個：暈眩結束得更快，之後的免疫持續得更久。</UpgradeBrainstemAdapter2.description>
+  <UpgradeBrainstemAdapter2.jobString>升級腦幹適配器</UpgradeBrainstemAdapter2.jobString>
+  <UpgradeBrainstemAdapter3.label>將腦幹適配器升級到 3 級</UpgradeBrainstemAdapter3.label>
+  <UpgradeBrainstemAdapter3.description>在已安裝的適配器上再接入一個：暈眩結束得更快，之後的免疫持續得更久。</UpgradeBrainstemAdapter3.description>
+  <UpgradeBrainstemAdapter3.jobString>升級腦幹適配器</UpgradeBrainstemAdapter3.jobString>
+</LanguageData>

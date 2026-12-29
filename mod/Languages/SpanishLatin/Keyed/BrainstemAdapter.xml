@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Level>nivel {0}</BrainstemAdapter_Level>
+  <BrainstemAdapter_Effect>El aturdimiento dura como máximo {0} s; después, ninguno hace efecto durante {1} s.</BrainstemAdapter_Effect>
+  <BrainstemAdapter_Guarding>El circuito aguantará {0} s más.</BrainstemAdapter_Guarding>
+</LanguageData>

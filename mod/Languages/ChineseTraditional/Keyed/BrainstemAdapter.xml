@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Level>{0} 級</BrainstemAdapter_Level>
+  <BrainstemAdapter_Effect>暈眩最長持續 {0} 秒，之後 {1} 秒內免疫暈眩。</BrainstemAdapter_Effect>
+  <BrainstemAdapter_Guarding>迴路還能維持 {0} 秒。</BrainstemAdapter_Guarding>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter.label>腦幹適配器</BrainstemAdapter.label>
+  <BrainstemAdapter.description>挨過第一次 EMP 之後，機械族會重建自己的迴路，第二次就不再起作用。人類做不到這一點：暈眩的大腦會與身體失去聯繫，每一次新的打擊都讓一切重來。\n\n適配器就是這樣一段迴路，從死去的機械族身上切下，移植到腦幹上。訊號一中斷，它就接管身體，並在一段時間內不讓新的故障通過。外科醫生發誓說，患者除了自己的想法之外什麼也聽不到。幾乎沒有人投訴過。\n\n它必須由外科醫生安裝：那些對著鏡子自己動手的人，沒有一個留下筆記。迴路會長進腦幹，再也無法取出。再用一個適配器、再動一次手術就能升級，總共最多三個：一個迴路接管身體，兩個彼此商量，三個則不再等大腦失靈。\n\n它也保留了機械族的弱點：EMP 會使植入者大腦休克。</BrainstemAdapter.description>
+</LanguageData>

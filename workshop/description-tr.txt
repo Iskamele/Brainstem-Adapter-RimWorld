@@ -32,5 +32,6 @@ Bilerek ayar koymadım: bu sabit bir ödünleşim, kaydırma çubuğu değil. G�
 [*]Devam eden bir oyuna eklenebilir. Mod kaldırılınca kayıt implantlar olmadan yüklenir ve bir kez kırmızı hatalar gösterir; yedek alın.
 [*]Combat Extended ile, 200'den fazla modluk bir listede denendi.
 [*]Yalnızca sersemlemeyi önler; felci veya diğer mod etkilerini önlemez.
-[*]Oyun içi metinler şimdilik yalnızca İngilizce ve Ukraynacadır. MIT lisansı, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]GitHub'da kaynak kodu[/url].
+[*]Oyunda Türkçe dahil 12 dil var. Çeviriyi henüz anadili Türkçe olan biri kontrol etmedi: düzeltmeler memnuniyetle karşılanır.
+[*]MIT lisansı, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]GitHub'da kaynak kodu[/url].
 [/list]

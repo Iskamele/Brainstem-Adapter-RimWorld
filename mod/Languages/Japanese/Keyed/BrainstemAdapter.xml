@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Level>レベル{0}</BrainstemAdapter_Level>
+  <BrainstemAdapter_Effect>スタンは最大{0}秒,その後{1}秒間はスタンしません.</BrainstemAdapter_Effect>
+  <BrainstemAdapter_Guarding>回路はあと{0}秒持ちます.</BrainstemAdapter_Guarding>
+</LanguageData>

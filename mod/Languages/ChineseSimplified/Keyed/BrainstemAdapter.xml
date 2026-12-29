@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Level>{0}级</BrainstemAdapter_Level>
+  <BrainstemAdapter_Effect>击晕最长持续{0}秒，之后{1}秒内免疫击晕。</BrainstemAdapter_Effect>
+  <BrainstemAdapter_Guarding>回路还能维持{0}秒。</BrainstemAdapter_Guarding>
+</LanguageData>

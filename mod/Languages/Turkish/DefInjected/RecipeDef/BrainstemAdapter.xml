@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_BrainstemAdapter.label>beyin sapı adaptörü yap</Make_BrainstemAdapter.label>
+  <Make_BrainstemAdapter.description>Ölü bir mekanoitten uyum devresini kesip çıkar ve ondan bir beyin sapı adaptörü yap.</Make_BrainstemAdapter.description>
+  <Make_BrainstemAdapter.jobString>Beyin sapı adaptörü yapıyor.</Make_BrainstemAdapter.jobString>
+  <InstallBrainstemAdapter.label>beyin sapı adaptörü naklet</InstallBrainstemAdapter.label>
+  <InstallBrainstemAdapter.description>Bir beyin sapı adaptörü naklet. Bir daha asla çıkarılamaz.</InstallBrainstemAdapter.description>
+  <InstallBrainstemAdapter.jobString>Beyin sapı adaptörü naklediyor.</InstallBrainstemAdapter.jobString>
+  <UpgradeBrainstemAdapter2.label>beyin sapı adaptörünü 2. seviyeye yükselt</UpgradeBrainstemAdapter2.label>
+  <UpgradeBrainstemAdapter2.description>Takılı adaptöre bir tane daha bağla: sersemleme daha çabuk biter, ardından gelen bağışıklık daha uzun sürer.</UpgradeBrainstemAdapter2.description>
+  <UpgradeBrainstemAdapter2.jobString>Beyin sapı adaptörünü yükseltiyor.</UpgradeBrainstemAdapter2.jobString>
+  <UpgradeBrainstemAdapter3.label>beyin sapı adaptörünü 3. seviyeye yükselt</UpgradeBrainstemAdapter3.label>
+  <UpgradeBrainstemAdapter3.description>Takılı adaptöre bir tane daha bağla: sersemleme daha çabuk biter, ardından gelen bağışıklık daha uzun sürer.</UpgradeBrainstemAdapter3.description>
+  <UpgradeBrainstemAdapter3.jobString>Beyin sapı adaptörünü yükseltiyor.</UpgradeBrainstemAdapter3.jobString>
+</LanguageData>

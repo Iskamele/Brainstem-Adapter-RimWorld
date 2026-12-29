@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_BrainstemAdapter.label>fabriquer un adaptateur du tronc cérébral</Make_BrainstemAdapter.label>
+  <Make_BrainstemAdapter.description>Extraire le circuit adaptatif d'un mécanoïde mort et en faire un adaptateur du tronc cérébral.</Make_BrainstemAdapter.description>
+  <Make_BrainstemAdapter.jobString>Fabrique un adaptateur du tronc cérébral.</Make_BrainstemAdapter.jobString>
+  <InstallBrainstemAdapter.label>installer un adaptateur du tronc cérébral</InstallBrainstemAdapter.label>
+  <InstallBrainstemAdapter.description>Installer un adaptateur du tronc cérébral. Il ne pourra jamais être retiré.</InstallBrainstemAdapter.description>
+  <InstallBrainstemAdapter.jobString>Installe un adaptateur du tronc cérébral.</InstallBrainstemAdapter.jobString>
+  <UpgradeBrainstemAdapter2.label>améliorer l'adaptateur du tronc cérébral au niveau 2</UpgradeBrainstemAdapter2.label>
+  <UpgradeBrainstemAdapter2.description>Relier un adaptateur de plus à celui déjà installé : les étourdissements s'achèvent plus vite et l'immunité qui les suit dure plus longtemps.</UpgradeBrainstemAdapter2.description>
+  <UpgradeBrainstemAdapter2.jobString>Améliore l'adaptateur du tronc cérébral.</UpgradeBrainstemAdapter2.jobString>
+  <UpgradeBrainstemAdapter3.label>améliorer l'adaptateur du tronc cérébral au niveau 3</UpgradeBrainstemAdapter3.label>
+  <UpgradeBrainstemAdapter3.description>Relier un adaptateur de plus à celui déjà installé : les étourdissements s'achèvent plus vite et l'immunité qui les suit dure plus longtemps.</UpgradeBrainstemAdapter3.description>
+  <UpgradeBrainstemAdapter3.jobString>Améliore l'adaptateur du tronc cérébral.</UpgradeBrainstemAdapter3.jobString>
+</LanguageData>

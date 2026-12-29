@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter.label>adaptateur du tronc cérébral</BrainstemAdapter.label>
+  <BrainstemAdapter.labelNoun>un adaptateur du tronc cérébral</BrainstemAdapter.labelNoun>
+  <BrainstemAdapter.description>Un circuit de mécanoïde sur le tronc cérébral. Quand un coup coupe le cerveau du corps, il prend le relais et, pendant un moment, ne laisse passer aucun nouvel étourdissement. Une IEM provoque un choc cérébral chez le porteur.</BrainstemAdapter.description>
+</LanguageData>

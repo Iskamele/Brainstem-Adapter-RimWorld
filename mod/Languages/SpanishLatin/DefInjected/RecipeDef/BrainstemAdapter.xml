@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_BrainstemAdapter.label>fabricar adaptador del tronco encefálico</Make_BrainstemAdapter.label>
+  <Make_BrainstemAdapter.description>Extrae el circuito adaptativo de un mecanoide muerto y conviértelo en un adaptador del tronco encefálico.</Make_BrainstemAdapter.description>
+  <Make_BrainstemAdapter.jobString>Fabricando adaptador del tronco encefálico.</Make_BrainstemAdapter.jobString>
+  <InstallBrainstemAdapter.label>implantar adaptador del tronco encefálico</InstallBrainstemAdapter.label>
+  <InstallBrainstemAdapter.description>Implanta un adaptador del tronco encefálico. No se podrá extraer nunca.</InstallBrainstemAdapter.description>
+  <InstallBrainstemAdapter.jobString>Implantando adaptador del tronco encefálico.</InstallBrainstemAdapter.jobString>
+  <UpgradeBrainstemAdapter2.label>mejorar adaptador del tronco encefálico al nivel 2</UpgradeBrainstemAdapter2.label>
+  <UpgradeBrainstemAdapter2.description>Une un adaptador más al ya implantado: el aturdimiento termina antes y la inmunidad posterior dura más.</UpgradeBrainstemAdapter2.description>
+  <UpgradeBrainstemAdapter2.jobString>Mejorando adaptador del tronco encefálico.</UpgradeBrainstemAdapter2.jobString>
+  <UpgradeBrainstemAdapter3.label>mejorar adaptador del tronco encefálico al nivel 3</UpgradeBrainstemAdapter3.label>
+  <UpgradeBrainstemAdapter3.description>Une un adaptador más al ya implantado: el aturdimiento termina antes y la inmunidad posterior dura más.</UpgradeBrainstemAdapter3.description>
+  <UpgradeBrainstemAdapter3.jobString>Mejorando adaptador del tronco encefálico.</UpgradeBrainstemAdapter3.jobString>
+</LanguageData>

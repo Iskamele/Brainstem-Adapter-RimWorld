@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Level>seviye {0}</BrainstemAdapter_Level>
+  <BrainstemAdapter_Effect>Sersemleme en fazla {0} sn sürer, ardından {1} sn boyunca yenisi etki etmez.</BrainstemAdapter_Effect>
+  <BrainstemAdapter_Guarding>Devre {0} sn daha dayanır.</BrainstemAdapter_Guarding>
+</LanguageData>

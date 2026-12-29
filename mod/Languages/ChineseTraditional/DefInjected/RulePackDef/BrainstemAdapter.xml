@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Withstood.rulePack.rulesStrings>
+    <li>r_logentry(priority=10)->爆炸沒能使[RECIPIENT_definite]暈眩。</li>
+    <li>r_logentry(priority=10)->[RECIPIENT_definite]抵住了爆炸造成的暈眩。</li>
+  </BrainstemAdapter_Withstood.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter_Withstood.rulePack.rulesStrings>
+    <li>r_logentry(priority=10)->[RECIPIENT_definite] nie daje się ogłuszyć.</li>
+    <li>r_logentry(priority=10)->Eksplozja nie zdołała ogłuszyć: [RECIPIENT_definite].</li>
+  </BrainstemAdapter_Withstood.rulePack.rulesStrings>
+</LanguageData>

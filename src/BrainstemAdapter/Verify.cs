@@ -1,6 +1,8 @@
 #if ADAPTER_VERIFY
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
+using System.Text.RegularExpressions;
 using HarmonyLib;
 using RimWorld;
 using Verse;
@@ -79,7 +81,7 @@ namespace BrainstemAdapter
                 Operate(surgery, pawn, null);
                 var got = (Hediff_Level)pawn.health.hediffSet.GetFirstHediffOfDef(hediff);
                 Check($"level {level}: level", got?.level, level);
-                Check($"level {level}: label", got.Label.EndsWith($" {level})") && !got.Label.Contains("BrainstemAdapter_"), true);
+                Check($"level {level}: label", got.Label.EndsWith(")") && got.Label.Contains(level.ToString()) && !got.Label.Contains("BrainstemAdapter_"), true);
 
                 var (max, immunity) = cycles[level - 1];
                 var stunner = pawn.stances.stunner;
@@ -130,17 +132,19 @@ namespace BrainstemAdapter
                 for (int n = 0; n < 30; n++) Find.TickManager.DoSingleTick();
                 return string.Join(" | ", Find.BattleLog.Battles.SelectMany(b => b.Entries).Where(e => !before.Contains(e) && e.Concerns(target)).Select(e => e.ToGameStringFromPOV(null)));
             }
-            var words = DefDatabase<RulePackDef>.GetNamed("BrainstemAdapter_Withstood").RulesPlusIncludes.OfType<Verse.Grammar.Rule_String>().Select(r => r.Generate()).ToList();
             foreach (var target in new[] { pawn, plain })
             {
                 var log = Blast(target);
                 Log.Message($"[Adapter] text: blast on {(target == pawn ? "the bearer" : "a plain colonist")}: {log}");
-                Check("log tells that the stun was withstood", words.Any(log.Contains), target == pawn);
+                Check("log tells that the stun was withstood", RefusalWords().Any(log.StripTags().Contains), target == pawn);
             }
+
+            Languages(pawn, item, recipe, Blast); // before EMP knocks the bearer out
 
             Check("no brain shock before EMP", pawn.health.hediffSet.HasHediff(HediffDef.Named("BrainShock")), false);
             pawn.TakeDamage(new DamageInfo(DamageDefOf.EMP, 50));
             Check("brain shock from EMP", pawn.health.hediffSet.HasHediff(HediffDef.Named("BrainShock")), true);
+            Log.Message($"[Adapter] text: blast on the shocked bearer, downed={pawn.Downed}: {Blast(pawn)} stun={pawn.stances.stunner.StunTicksLeft}");
             plain.TakeDamage(new DamageInfo(DamageDefOf.EMP, 50));
             Check("no implant: no shock from EMP", plain.health.hediffSet.HasHediff(HediffDef.Named("BrainShock")), false);
 
@@ -167,6 +171,51 @@ namespace BrainstemAdapter
             bench.billStack.AddBill(recipe.MakeNewBill());
             Find.ResearchManager.FinishProject(recipe.researchPrerequisite);
             GameDataSaveLoader.SaveGame("BrainstemAdapterTest");
+        }
+
+        /// <summary>Every other language of the mod in turn, without a restart: its names, the tip and the line of the battle log.</summary>
+        private void Languages(Pawn pawn, ThingDef item, RecipeDef recipe, System.Func<Pawn, string> blast)
+        {
+            var own = LanguageDatabase.activeLanguage;
+            var ours = new DirectoryInfo(Path.Combine(LoadedModManager.RunningMods.First(m => m.PackageId == "iskamele.brainstemadapter").RootDir, "Languages"))
+                .GetDirectories().Select(d => d.Name).Where(n => n != "English" && n != own.LegacyFolderName).ToList();
+            var labels = new HashSet<string>();
+            foreach (var name in ours)
+            {
+                var language = LanguageDatabase.AllLoadedLanguages.FirstOrDefault(l => l.LegacyFolderName == name || l.folderName == name);
+                if (language == null) { Check($"{name}: known to the game", false, true); continue; }
+                Apply(language);
+                Check($"{name}: no loading errors", string.Join("; ", language.loadErrors.Concat(language.defInjections.SelectMany(p => p.loadErrors)).Where(e => e.Contains("Brainstem"))), "");
+                Check($"{name}: names translated", item.label != "brainstem adapter" && recipe.label != "make brainstem adapter", true);
+                labels.Add(name + recipe.label);
+                Skip(5000);
+                pawn.stances.stunner.StunFor(600, null);
+                var adapter = (Hediff_Level)pawn.health.hediffSet.GetFirstHediffOfDef(HediffDef.Named("BrainstemAdapter"));
+                string tip = adapter.GetComp<HediffComp_StunGuard>().CompTipStringExtra;
+                Check($"{name}: texts of the implant", !tip.Contains("BrainstemAdapter_") && !tip.Contains("{") && !tip.Contains("last up to") && !adapter.Label.Contains("BrainstemAdapter_"), true);
+                pawn.stances.stunner.StopStun();
+                string log = blast(pawn).StripTags();
+                Check($"{name}: log line", RefusalWords().Any(log.Contains) && !log.Contains("[") && !log.Contains("ERR"), true);
+                Log.Message($"[Adapter] text: {adapter.Label} / {tip.Replace("\n", "⏎")} / {log}");
+            }
+            Check("languages differ", labels.Count, ours.Count);
+            LanguageDatabase.activeLanguage = own;
+        }
+
+        /// <summary>What the log says of a refused stun: the longest piece of each sentence without the pawn's name.</summary>
+        private static List<string> RefusalWords() => DefDatabase<RulePackDef>.GetNamed("BrainstemAdapter_Withstood").RulesPlusIncludes.OfType<Verse.Grammar.Rule_String>()
+            .Select(r => Regex.Split(r.Generate(), @"\[[^\]]*\]|\(은\)는").OrderByDescending(x => x.Length).First().Trim()).ToList();
+
+        private static void Apply(LoadedLanguage language)
+        {
+            LanguageDatabase.activeLanguage = language;
+            language.InjectIntoData_BeforeImpliedDefs();
+            language.InjectIntoData_AfterImpliedDefs();
+            foreach (var pack in DefDatabase<RulePackDef>.AllDefs) // drop the sentences already read from the old texts
+            {
+                Traverse.Create(pack).Field("cachedRules").SetValue(null);
+                if (Traverse.Create(pack).Field("rulePack").GetValue() is { } rules) Traverse.Create(rules).Field("rulesResolved").SetValue(null);
+            }
         }
     }
 

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BrainstemAdapter.label>뇌간 어댑터</BrainstemAdapter.label>
+  <BrainstemAdapter.labelNoun>뇌간 어댑터</BrainstemAdapter.labelNoun>
+  <BrainstemAdapter.description>뇌간에 이식된 메카노이드 회로입니다. 타격으로 뇌와 몸의 연결이 끊기면 제어를 넘겨받고, 한동안 새로운 기절을 통과시키지 않습니다. EMP를 맞으면 뇌충격이 옵니다.</BrainstemAdapter.description>
+</LanguageData>

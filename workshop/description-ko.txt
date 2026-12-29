@@ -32,5 +32,6 @@
 [*]진행 중인 게임에 추가해도 됩니다. 모드를 빼도 세이브는 불러와지지만 임플란트는 사라지고 빨간 오류가 한 번 나옵니다. 백업해 두세요.
 [*]Combat Extended를 포함한 200개 이상의 모드 목록에서 테스트했습니다.
 [*]기절만 막습니다. 마비나 다른 모드의 효과는 막지 않습니다.
-[*]게임 내 텍스트는 현재 영어와 우크라이나어뿐입니다. MIT 라이선스, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]GitHub 소스 코드[/url].
+[*]한국어를 포함한 12개 언어를 지원합니다. 번역은 아직 원어민의 검토를 받지 않았으니, 수정 제안을 환영합니다.
+[*]MIT 라이선스, [url=https://github.com/Iskamele/Brainstem-Adapter-RimWorld]GitHub 소스 코드[/url].
 [/list]
