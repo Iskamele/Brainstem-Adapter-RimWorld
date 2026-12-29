@@ -19,7 +19,7 @@ trap restore EXIT
 step() {
   echo "== $1"
   case $1 in reload|removed) build BrainstemAdapter; build LoadTest; cp src/LoadTest/About.xml build/LoadTest/About/; ln -sfn "$PWD/build/LoadTest" "$G/LoadTest";;
-    *) build BrainstemAdapter -p:DefineConstants=ADAPTER_VERIFY;; esac | grep -v "Build succeeded"
+    *) build BrainstemAdapter -p:DefineConstants=ADAPTER_VERIFY;; esac | grep " error " && exit 1
   ln -sfn "$PWD/mod" "$G/BrainstemAdapter"
   python3 -I - "$B" "$C" "$1" <<'PY'
 import re, sys

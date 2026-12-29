@@ -8,6 +8,7 @@ Mechanoids adapt to EMP after the first pulse. People never adapt to being stunn
 [*]A stun is cut short, and for a while after it no other lands.
 [*]Blows during the stun do not prolong it, and blows during the immunity do not prolong the immunity.
 [*]Works on stuns from hits and from abilities alike.
+[*]The battle log tells when a blast failed to stun the bearer.
 [/list]
 
 [table]

@@ -191,4 +191,25 @@
     </modExtensions>
   </RecipeDef>
 
+  <!-- words of the battle log for a stun that the adapter refused: "was ... by the explosion" -->
+  <RulePackDef>
+    <defName>BrainstemAdapter_Withstood</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>damaged_past->not stunned</li>
+        <li>damaged_past->not even dizzied</li>
+        <li>damaged_past->not stopped</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <DamageDef>
+    <defName>BrainstemAdapter_Withstood</defName>
+    <label>withstood stun</label>
+    <harmsHealth>false</harmsHealth>
+    <externalViolence>false</externalViolence>
+    <makesBlood>false</makesBlood>
+    <combatLogRules>BrainstemAdapter_Withstood</combatLogRules>
+  </DamageDef>
+
 </Defs>

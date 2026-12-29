@@ -116,6 +116,28 @@ namespace BrainstemAdapter
             Check("Medicine of the surgeon", string.Join(",", surgeries.Select(r => r.skillRequirements.Single().minLevel)), "8,12,16");
             foreach (var r in surgeries) Log.Message($"[Adapter] text: {r.LabelCap} / {r.description}");
 
+            pawn.stances.stunner.StopStun();
+            Skip(60000); // the battles so far are over
+            pawn.stances.stunner.StunFor(600, null);
+            pawn.stances.stunner.StopStun();
+            plain.stances.stunner.StunFor(600, null); // a newer battle elsewhere: the bearer's is no longer the first in the log
+            plain.stances.stunner.StopStun();
+            Check("two battles at once", pawn.records.BattleActive != null && pawn.records.BattleActive != Find.BattleLog.Battles[0], true);
+            string Blast(Pawn target)
+            {
+                var before = Find.BattleLog.Battles.SelectMany(b => b.Entries).ToHashSet();
+                GenExplosion.DoExplosion(target.Position, target.Map, 0.9f, DamageDefOf.Stun, null, 20);
+                for (int n = 0; n < 30; n++) Find.TickManager.DoSingleTick();
+                return string.Join(" | ", Find.BattleLog.Battles.SelectMany(b => b.Entries).Where(e => !before.Contains(e) && e.Concerns(target)).Select(e => e.ToGameStringFromPOV(null)));
+            }
+            var words = DefDatabase<RulePackDef>.GetNamed("BrainstemAdapter_Withstood").RulesPlusIncludes.OfType<Verse.Grammar.Rule_String>().Select(r => r.Generate()).ToList();
+            foreach (var target in new[] { pawn, plain })
+            {
+                var log = Blast(target);
+                Log.Message($"[Adapter] text: blast on {(target == pawn ? "the bearer" : "a plain colonist")}: {log}");
+                Check("log tells that the stun was withstood", words.Any(log.Contains), target == pawn);
+            }
+
             Check("no brain shock before EMP", pawn.health.hediffSet.HasHediff(HediffDef.Named("BrainShock")), false);
             pawn.TakeDamage(new DamageInfo(DamageDefOf.EMP, 50));
             Check("brain shock from EMP", pawn.health.hediffSet.HasHediff(HediffDef.Named("BrainShock")), true);

@@ -42,6 +42,7 @@ namespace BrainstemAdapter
         {
             int now = Find.TickManager.TicksGame;
             if (StunGuard.Allow(now, ref ticks, Level.maxStunTicks, Level.immunityTicks, ref guardedUntil)) return true;
+            BattleLogOfRefusal.Mark(Pawn);
             if (Pawn.Spawned && (now >= nextMote || nextMote - now > TicksBetweenMotes))
             {
                 nextMote = now + TicksBetweenMotes;

@@ -41,6 +41,8 @@ namespace LoadTest
             var bills = map.listerBuildings.allBuildingsColonist.Concat(map.listerThings.AllThings.OfType<Building>()).Distinct().OfType<Building_WorkTable>().Sum(b => b.billStack.Count);
             for (int n = 0; n < 300; n++) Find.TickManager.DoSingleTick();
             Log.Message($"[Adapter] LOADED colonists={pawns.Count} broken={pawns.Count(p => p.health.hediffSet.hediffs.Any(h => h?.def == null))} implants=[{string.Join("; ", implants)}] items={items} bills={bills}, 300 ticks passed");
+            foreach (var entry in Find.BattleLog.Battles.SelectMany(b => b.Entries).OfType<BattleLogEntry_ExplosionImpact>())
+                Log.Message($"[Adapter] LOG {entry.ToGameStringFromPOV(null)}");
             Log.Message("[Adapter] DONE");
         }
     }
