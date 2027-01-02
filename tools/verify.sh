@@ -13,7 +13,7 @@ running && { echo "GAME RUNNING, not touching it"; exit 1; }
 build() { (cd src/$1 && dotnet build -c Release "${@:2}" 2>&1 | grep -E " error |Build succeeded" | sort -u) }
 P="$HOME/Library/Application Support/RimWorld/Config/Prefs.xml"
 B=$(mktemp); cp -p "$C" "$B"; Q=$(mktemp); cp -p "$P" "$Q"
-restore() { cp -p "$B" "$C" && cp -p "$Q" "$P" && echo "mod list and language restored"; [ -L "$G/LoadTest" ] && unlink "$G/LoadTest"; build BrainstemAdapter }
+restore() { cp -p "$B" "$C" && cp -p "$Q" "$P" && echo "mod list, language and sound restored"; [ -L "$G/LoadTest" ] && unlink "$G/LoadTest"; build BrainstemAdapter }
 trap restore EXIT
 
 step() {
@@ -38,6 +38,7 @@ if step in ('reload', 'removed'):
 open(path, 'w', encoding='utf-8').write(s[:m.start(1)] + '\n' + ''.join('    <li>%s</li>\n' % i for i in ids) + '  ' + s[m.end(1):])
 PY
   case $1 in core) W="English";; chinese) W="ChineseSimplified (简体中文)";; full) W="";; *) W="Ukrainian (Українська)";; esac
+  sed -i "" "s#<volumeMaster>.*</volumeMaster>#<volumeMaster>0</volumeMaster>#" "$P" # silent
   [ -n "$W" ] && sed -i "" "s#<langFolderName>.*</langFolderName>#<langFolderName>$W</langFolderName>#" "$P"
   M=$(head -2 "$L" | tail -1); open "steam://rungameid/294100"
   for i in $(seq 1 $([ "$1" = full ] && echo 420 || echo 120)); do
